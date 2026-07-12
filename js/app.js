@@ -31,6 +31,51 @@
     applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
   });
 
+  /* ---------- Preloader ---------- */
+  (function preloader() {
+    const el = $("#preloader");
+    if (!el) return;
+
+    if (reducedMotion) {
+      el.remove();
+      return;
+    }
+
+    document.body.classList.add("loading");
+    const fill = $("#preloader-fill");
+    const count = $("#preloader-count");
+    const MIN_TIME = 1500; // let the animation breathe even on instant loads
+    const start = performance.now();
+
+    let loaded = document.readyState === "complete";
+    window.addEventListener("load", () => (loaded = true), { once: true });
+
+    let progress = 0;
+    (function tick() {
+      // Creep toward 90% while assets load, then race to 100%
+      const target = loaded ? 100 : 90;
+      progress = Math.min(progress + (target - progress) * 0.05 + 0.2, 100);
+      fill.style.width = progress + "%";
+      count.textContent = Math.floor(progress) + "%";
+
+      if (progress >= 99.5 && performance.now() - start >= MIN_TIME) {
+        fill.style.width = "100%";
+        count.textContent = "100%";
+        setTimeout(finish, 300);
+      } else {
+        requestAnimationFrame(tick);
+      }
+    })();
+
+    function finish() {
+      el.classList.add("done");
+      document.body.classList.remove("loading");
+      // Let the page know it can start its entrance animations
+      document.dispatchEvent(new Event("amox:ready"));
+      setTimeout(() => el.remove(), 1000);
+    }
+  })();
+
   /* ---------- Starfield background ---------- */
   (function starfield() {
     const canvas = $("#stars");
@@ -264,7 +309,15 @@
     },
     { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
   );
-  $$(".reveal").forEach((el) => revealObserver.observe(el));
+  function startReveals() {
+    $$(".reveal").forEach((el) => revealObserver.observe(el));
+  }
+  // Hold the entrance animations until the preloader curtain lifts
+  if (document.body.classList.contains("loading")) {
+    document.addEventListener("amox:ready", startReveals, { once: true });
+  } else {
+    startReveals();
+  }
 
   /* ---------- Animated counters ---------- */
   const counterObserver = new IntersectionObserver(
