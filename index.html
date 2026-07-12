@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AmoxDev — Business Website Developer</title>
+  <meta name="description" content="AmoxDev builds fast, modern, SEO-friendly business websites, landing pages and online stores that convert visitors into customers." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c5cff'/><stop offset='1' stop-color='%2300d4ff'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='%230b0d1e'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='url(%23g)'>A</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner container">
+      <a href="#home" class="logo" data-magnetic>Amox<span>Dev</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#stack" class="nav-link">Stack</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark / light mode" data-magnetic>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero section" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal">👋 Hi, I'm AmoxDev</p>
+          <h1 class="hero-title reveal" style="--d:.08s">
+            I build <span class="gradient-text">business websites</span><br />
+            that win customers.
+          </h1>
+          <p class="hero-sub reveal" style="--d:.16s">
+            Fast, modern and SEO-friendly websites for businesses that want to stand out online —
+            from landing pages to full e-commerce stores.
+          </p>
+          <div class="hero-cta reveal" style="--d:.24s">
+            <a href="#projects" class="btn btn-primary" data-magnetic><span>View My Work</span></a>
+            <a href="#contact" class="btn btn-ghost" data-magnetic><span>Get In Touch</span></a>
+          </div>
+          <div class="hero-badges reveal" style="--d:.32s">
+            <span class="badge-dot"></span> Available for freelance projects
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s" aria-hidden="true">
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <div class="code-card glass floating" data-tilt>
+            <div class="code-card-bar">
+              <i></i><i></i><i></i>
+              <em>amoxdev.site</em>
+            </div>
+            <pre class="code-lines"><code><span class="c-kw">const</span> <span class="c-var">client</span> = <span class="c-fn">hire</span>(<span class="c-str">'AmoxDev'</span>);
+
+<span class="c-var">client</span>.<span class="c-fn">gets</span>({
+  design:  <span class="c-str">'modern ✦'</span>,
+  speed:   <span class="c-str">'blazing ⚡'</span>,
+  seo:     <span class="c-str">'ranked #1 🚀'</span>,
+  support: <span class="c-str">'always 24/7'</span>
+});</code></pre>
+          </div>
+          <div class="chip-float chip-a glass">⚡ Fast Delivery</div>
+          <div class="chip-float chip-b glass">🎯 SEO Ready</div>
+          <div class="chip-float chip-c glass">📱 100% Responsive</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-eyebrow reveal">About Me</p>
+        <h2 class="section-title reveal">Turning ideas into <span class="gradient-text">digital reality</span></h2>
+
+        <div class="about-grid">
+          <div class="about-text glass card reveal">
+            <h3>Who I am</h3>
+            <p>
+              I'm a web developer focused on <strong>business websites</strong>. I help companies,
+              startups and local businesses get a professional online presence that actually brings
+              in customers — not just a pretty page.
+            </p>
+            <p>
+              Every project I build is fast, mobile-friendly and optimised for search engines,
+              because a website only matters if people can find it and enjoy using it.
+            </p>
+            <ul class="about-points">
+              <li>Pixel-perfect, conversion-focused design</li>
+              <li>Performance &amp; SEO built in from day one</li>
+              <li>Clear communication and on-time delivery</li>
+              <li>Ongoing support after launch</li>
+            </ul>
+          </div>
+
+          <div class="about-side">
+            <div class="stats-grid">
+              <div class="stat glass card reveal" style="--d:.05s">
+                <span class="stat-num" data-count="20">0</span><span class="stat-plus">+</span>
+                <p>Projects Built</p>
+              </div>
+              <div class="stat glass card reveal" style="--d:.1s">
+                <span class="stat-num" data-count="15">0</span><span class="stat-plus">+</span>
+                <p>Happy Clients</p>
+              </div>
+              <div class="stat glass card reveal" style="--d:.15s">
+                <span class="stat-num" data-count="3">0</span><span class="stat-plus">+</span>
+                <p>Years Coding</p>
+              </div>
+              <div class="stat glass card reveal" style="--d:.2s">
+                <span class="stat-num" data-count="100">0</span><span class="stat-plus">%</span>
+                <p>Client Satisfaction</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MY STACK ============ -->
+    <section class="section" id="stack">
+      <div class="container">
+        <p class="section-eyebrow reveal">✱ My Stack</p>
+        <h2 class="section-title reveal">Tools I <span class="gradient-text">build with</span></h2>
+
+        <div class="stack">
+          <div class="stack-row">
+            <h3 class="stack-cat reveal">Frontend</h3>
+            <div class="stack-items">
+              <button type="button" class="tech-pill"><img src="assets/icons/html5.svg" alt="" loading="lazy" /><span>HTML</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/css3.svg" alt="" loading="lazy" /><span>CSS</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/tailwindcss.svg" alt="" loading="lazy" /><span>Tailwind CSS</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/bootstrap.svg" alt="" loading="lazy" /><span>Bootstrap</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/sass.svg" alt="" loading="lazy" /><span>SASS</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/styledcomponents.svg" alt="" loading="lazy" /><span>Styled-Components</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/javascript.svg" alt="" loading="lazy" /><span>JavaScript</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/typescript.svg" alt="" loading="lazy" /><span>TypeScript</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/react.svg" alt="" loading="lazy" /><span>React</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/nextjs.svg" alt="" loading="lazy" class="ic-mono" /><span>Next.Js</span></button>
+              <button type="button" class="tech-pill"><span class="pill-emoji">🐻</span><span>Zustand</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/redux.svg" alt="" loading="lazy" /><span>Redux-Toolkit</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/framermotion.svg" alt="" loading="lazy" /><span>Motion</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/gsap.svg" alt="" loading="lazy" /><span>GSAP</span></button>
+            </div>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat reveal">Backend</h3>
+            <div class="stack-items">
+              <button type="button" class="tech-pill"><img src="assets/icons/nodejs.svg" alt="" loading="lazy" /><span>Node.Js</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/express.svg" alt="" loading="lazy" class="ic-mono" /><span>Express.Js</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/hono.svg" alt="" loading="lazy" /><span>Hono</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/mongodb.svg" alt="" loading="lazy" /><span>MongoDB</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/supabase.svg" alt="" loading="lazy" /><span>Supabase</span></button>
+            </div>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat reveal">Mobile</h3>
+            <div class="stack-items">
+              <button type="button" class="tech-pill"><img src="assets/icons/expo.svg" alt="" loading="lazy" class="ic-mono" /><span>React Native ( Expo )</span></button>
+            </div>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat reveal">Testing</h3>
+            <div class="stack-items">
+              <button type="button" class="tech-pill"><img src="assets/icons/jest.svg" alt="" loading="lazy" /><span>Jest</span></button>
+            </div>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat reveal">Tools</h3>
+            <div class="stack-items">
+              <button type="button" class="tech-pill"><img src="assets/icons/git.svg" alt="" loading="lazy" /><span>Git</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/github.svg" alt="" loading="lazy" class="ic-mono" /><span>GitHub</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/vim.svg" alt="" loading="lazy" /><span>VIM</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/vscode.svg" alt="" loading="lazy" /><span>VSCODE</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/bun.svg" alt="" loading="lazy" /><span>Bun</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/npm.svg" alt="" loading="lazy" /><span>NPM</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/pnpm.svg" alt="" loading="lazy" /><span>PNPM</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/yarn.svg" alt="" loading="lazy" /><span>Yarn</span></button>
+              <button type="button" class="tech-pill"><img src="assets/icons/postman.svg" alt="" loading="lazy" /><span>Postman</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-eyebrow reveal">My Work</p>
+        <h2 class="section-title reveal">Featured <span class="gradient-text">projects</span></h2>
+        <p class="section-sub reveal">Browse by category, search, or open a live preview. Projects are loaded from <code>data/projects.json</code>.</p>
+
+        <div class="projects-toolbar reveal">
+          <div class="search-box glass">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="search-input" placeholder="Search projects, tags, categories…" aria-label="Search projects" />
+          </div>
+          <div class="sort-box glass">
+            <label for="sort-select">Sort</label>
+            <select id="sort-select" aria-label="Sort projects">
+              <option value="newest">Newest</option>
+              <option value="oldest">Oldest</option>
+              <option value="alpha">A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips reveal" id="chips" role="tablist" aria-label="Project categories"></div>
+
+        <div class="projects-notice glass" id="projects-notice" hidden>
+          ⚠ Showing built-in demo projects. To load <code>data/projects.json</code>, open this site
+          with a local server (e.g. the “Live Server” extension in VS Code) or deploy it online.
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+        <p class="projects-empty" id="projects-empty" hidden>No projects match your search. Try different keywords.</p>
+        <nav class="pagination" id="pagination" aria-label="Projects pagination"></nav>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="section-eyebrow reveal">What I Do</p>
+        <h2 class="section-title reveal">Services that <span class="gradient-text">grow your business</span></h2>
+
+        <div class="services-grid">
+          <div class="service glass card reveal" style="--d:.05s" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="2" y1="9" x2="22" y2="9"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></svg></div>
+            <h3>Business Websites</h3>
+            <p>Complete multi-page websites for companies — services, team, blog and contact, all tailored to your brand.</p>
+            <ul><li>Custom design</li><li>CMS so you can edit content</li><li>Analytics setup</li></ul>
+          </div>
+
+          <div class="service glass card reveal" style="--d:.1s" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Landing Pages</h3>
+            <p>High-converting single pages for campaigns, product launches and lead generation — built for speed.</p>
+            <ul><li>Conversion-focused copy layout</li><li>A/B-test ready</li><li>Lead capture forms</li></ul>
+          </div>
+
+          <div class="service glass card reveal" style="--d:.15s" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <h3>SEO Optimization</h3>
+            <p>Get found on Google. Technical SEO, on-page optimisation and local SEO so customers can discover you.</p>
+            <ul><li>Keyword research</li><li>Core Web Vitals tuning</li><li>Local business listings</li></ul>
+          </div>
+
+          <div class="service glass card reveal" style="--d:.2s" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
+            <h3>UI/UX Design</h3>
+            <p>Clean, modern interfaces designed around your users — wireframes to polished, animated final designs.</p>
+            <ul><li>Figma prototypes</li><li>Design systems</li><li>Micro-interactions</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section-eyebrow reveal">Contact</p>
+        <h2 class="section-title reveal">Have a project in mind?<br /><span class="gradient-text">Let's build it together.</span></h2>
+
+        <div class="contact-grid">
+          <div class="glass card contact-info reveal">
+            <h3>Let's talk</h3>
+            <p>Tell me about your business and what you need — I'll reply within 24 hours with ideas and a free quote.</p>
+            <a class="contact-email" href="mailto:iyaashahmed7@gmail.com" data-magnetic>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              iyaashahmed7@gmail.com
+            </a>
+            <div class="socials">
+              <a href="https://github.com/amoxdev" target="_blank" rel="noopener" aria-label="GitHub" data-magnetic><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.77 1.05.77 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" data-magnetic><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+              <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X / Twitter" data-magnetic><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></svg></a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" data-magnetic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            </div>
+          </div>
+
+          <form class="glass card contact-form reveal" id="contact-form" style="--d:.1s">
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input type="text" id="cf-name" name="name" placeholder="John Smith" required />
+            </div>
+            <div class="field">
+              <label for="cf-email">Your email</label>
+              <input type="email" id="cf-email" name="email" placeholder="john@company.com" required />
+            </div>
+            <div class="field">
+              <label for="cf-message">Project details</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="I need a website for my business…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" data-magnetic><span>Send Message 🚀</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Amox<span>Dev</span></a>
+      <p>© <span id="year">2026</span> AmoxDev — Building websites that mean business.</p>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Project preview modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog glass">
+      <button class="modal-close" data-close-modal aria-label="Close preview" data-magnetic>✕</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+        <span class="modal-category" id="modal-category"></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <p class="modal-date" id="modal-date"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-actions">
+          <a href="#" target="_blank" rel="noopener" class="btn btn-primary" id="modal-live" data-magnetic><span>🌐 Live Website</span></a>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-ghost" id="modal-github" data-magnetic><span>GitHub Repo</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="data/projects.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+/* ============================================================
+   AmoxDev — app.js
+   Theme toggle · custom cursor · magnetic buttons · reveals ·
+   navbar · counters · tilt · contact form · toast
+   ============================================================ */
+(function () {
+  "use strict";
+
+  const root = document.documentElement;
+  const $ = (sel, ctx = document) => ctx.querySelector(sel);
+  const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
+  const finePointer = window.matchMedia("(pointer: fine)").matches;
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Theme toggle (persisted in localStorage) ---------- */
+  const THEME_KEY = "amoxdev-theme";
+
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+    localStorage.setItem(THEME_KEY, theme);
+  }
+
+  const savedTheme = localStorage.getItem(THEME_KEY);
+  if (savedTheme) {
+    root.dataset.theme = savedTheme;
+  } else if (window.matchMedia("(prefers-color-scheme: light)").matches) {
+    root.dataset.theme = "light";
+  }
+
+  $("#theme-toggle").addEventListener("click", () => {
+    applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+  });
+
+  /* ---------- Custom cursor + spotlight ---------- */
+  const dot = $(".cursor-dot");
+  const ring = $(".cursor-ring");
+  const spotlight = $(".spotlight");
+
+  if (finePointer && !reducedMotion) {
+    let mx = innerWidth / 2, my = innerHeight / 3;
+    let rx = mx, ry = my;
+
+    window.addEventListener("mousemove", (e) => {
+      mx = e.clientX;
+      my = e.clientY;
+      dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%, -50%)`;
+      spotlight.style.setProperty("--mx", mx + "px");
+      spotlight.style.setProperty("--my", my + "px");
+    });
+
+    (function animateRing() {
+      rx += (mx - rx) * 0.16;
+      ry += (my - ry) * 0.16;
+      ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%, -50%)`;
+      requestAnimationFrame(animateRing);
+    })();
+
+    // Grow the ring over interactive elements (works for dynamic content too)
+    const HOVER_SEL = "a, button, .chip, .project-card, input, textarea, select, label";
+    document.addEventListener("mouseover", (e) => {
+      if (e.target.closest(HOVER_SEL)) ring.classList.add("is-hover");
+    });
+    document.addEventListener("mouseout", (e) => {
+      if (e.target.closest(HOVER_SEL)) ring.classList.remove("is-hover");
+    });
+  } else {
+    dot.remove();
+    ring.remove();
+  }
+
+  /* ---------- Magnetic buttons ---------- */
+  function makeMagnetic(el) {
+    const strength = 0.35;
+    el.addEventListener("mousemove", (e) => {
+      const r = el.getBoundingClientRect();
+      const x = e.clientX - (r.left + r.width / 2);
+      const y = e.clientY - (r.top + r.height / 2);
+      el.style.transform = `translate(${x * strength}px, ${y * strength}px)`;
+    });
+    el.addEventListener("mouseleave", () => {
+      el.style.transition = "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)";
+      el.style.transform = "";
+      setTimeout(() => (el.style.transition = ""), 500);
+    });
+  }
+
+  if (finePointer && !reducedMotion) {
+    $$("[data-magnetic]").forEach(makeMagnetic);
+    // Expose for dynamically rendered elements (project cards / modal)
+    window.__makeMagnetic = makeMagnetic;
+  }
+
+  /* ---------- 3D tilt effect ---------- */
+  function makeTilt(el) {
+    if (!finePointer || reducedMotion) return;
+    const MAX = 8;
+    el.addEventListener("mousemove", (e) => {
+      const r = el.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - 0.5;
+      const py = (e.clientY - r.top) / r.height - 0.5;
+      el.style.transform = `perspective(900px) rotateX(${-py * MAX}deg) rotateY(${px * MAX}deg) translateY(-4px)`;
+    });
+    el.addEventListener("mouseleave", () => {
+      el.style.transition = "transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)";
+      el.style.transform = "";
+      setTimeout(() => (el.style.transition = ""), 600);
+    });
+  }
+  $$("[data-tilt]").forEach(makeTilt);
+  window.__makeTilt = makeTilt;
+
+  /* ---------- Scroll reveal ---------- */
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  );
+  $$(".reveal").forEach((el) => revealObserver.observe(el));
+
+  /* ---------- Animated counters ---------- */
+  const counterObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseInt(el.dataset.count, 10);
+        const duration = 1400;
+        const start = performance.now();
+        (function tick(now) {
+          const p = Math.min((now - start) / duration, 1);
+          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(tick);
+        })(start);
+        counterObserver.unobserve(el);
+      });
+    },
+    { threshold: 0.5 }
+  );
+  $$(".stat-num").forEach((el) => counterObserver.observe(el));
+
+  /* ---------- My Stack: replayable scroll reveal + click pop ---------- */
+  const stackRows = $$(".stack-items");
+
+  // Stagger delay per pill within its row
+  stackRows.forEach((row) => {
+    $$(".tech-pill", row).forEach((pill, i) => {
+      pill.style.setProperty("--d", (i * 0.055).toFixed(3) + "s");
+    });
+  });
+
+  // Unlike .reveal, this observer keeps watching — the animation replays
+  // every time the row scrolls back into view (down OR up)
+  const stackObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        $$(".tech-pill", entry.target).forEach((pill) => {
+          pill.classList.toggle("in", entry.isIntersecting);
+        });
+      });
+    },
+    { threshold: 0.1, rootMargin: "0px 0px -20px 0px" }
+  );
+  stackRows.forEach((row) => stackObserver.observe(row));
+
+  // Click → bouncy pop animation
+  document.addEventListener("click", (e) => {
+    const pill = e.target.closest(".tech-pill");
+    if (!pill) return;
+    pill.classList.remove("pop");
+    void pill.offsetWidth; // restart the animation
+    pill.classList.add("pop");
+    pill.addEventListener("animationend", () => pill.classList.remove("pop"), { once: true });
+  });
+
+  /* ---------- Navbar: scrolled state + active link + mobile menu ---------- */
+  const navbar = $("#navbar");
+  const navLinks = $("#nav-links");
+  const hamburger = $("#hamburger");
+
+  function onScroll() {
+    navbar.classList.toggle("scrolled", window.scrollY > 40);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  hamburger.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    hamburger.classList.toggle("open", open);
+    hamburger.setAttribute("aria-expanded", String(open));
+  });
+
+  navLinks.addEventListener("click", (e) => {
+    if (e.target.matches(".nav-link")) {
+      navLinks.classList.remove("open");
+      hamburger.classList.remove("open");
+      hamburger.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  // Highlight the nav link of the section in view
+  const sections = $$("main section[id]");
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        $$(".nav-link").forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+        });
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+  sections.forEach((s) => sectionObserver.observe(s));
+
+  /* ---------- Hero parallax ---------- */
+  const heroVisual = $(".hero-visual");
+  if (heroVisual && finePointer && !reducedMotion) {
+    $(".hero").addEventListener("mousemove", (e) => {
+      const x = (e.clientX / innerWidth - 0.5) * 18;
+      const y = (e.clientY / innerHeight - 0.5) * 14;
+      heroVisual.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  const toast = $("#toast");
+  let toastTimer;
+  window.showToast = function (msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 3500);
+  };
+
+  /* ---------- Contact form (opens the visitor's email app) ---------- */
+  $("#contact-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = $("#cf-name").value.trim();
+    const email = $("#cf-email").value.trim();
+    const message = $("#cf-message").value.trim();
+    const subject = encodeURIComponent(`Project inquiry from ${name}`);
+    const body = encodeURIComponent(`Hi AmoxDev,\n\n${message}\n\n— ${name}\n${email}`);
+    window.location.href = `mailto:iyaashahmed7@gmail.com?subject=${subject}&body=${body}`;
+    window.showToast("Opening your email app… 📨");
+  });
+
+  /* ---------- Footer year ---------- */
+  $("#year").textContent = new Date().getFullYear();
+})();
