@@ -64,7 +64,9 @@
         phase: Math.random() * Math.PI * 2,    // twinkle offset
         twinkle: 0.4 + Math.random() * 1.6,    // twinkle speed
         depth: 0.2 + Math.random() * 0.8,      // parallax layer
-        drift: 0.008 + Math.random() * 0.03,   // slow upward drift
+        amp: 4 + Math.random() * 14,           // up/down float distance
+        bobSpeed: 0.15 + Math.random() * 0.5,  // up/down float speed
+        bobPhase: Math.random() * Math.PI * 2, // so dots don't move in sync
       }));
     }
 
@@ -98,13 +100,14 @@
       ctx.clearRect(0, 0, W, H);
 
       for (const s of stars) {
-        s.y -= s.drift * (dt / 16.7);
-        if (s.y < -4) { s.y = H + 4; s.x = Math.random() * W; }
+        // Floating motion: bob up & down with a light sideways sway
+        const bob = Math.sin(t * s.bobSpeed * 2 + s.bobPhase) * s.amp;
+        const sway = Math.cos(t * s.bobSpeed + s.bobPhase) * s.amp * 0.35;
 
         const a = s.base * (0.5 + 0.5 * Math.sin(t * s.twinkle + s.phase));
         const alpha = lightMode ? a * 0.5 : a;
-        const x = s.x + parallaxX * s.depth;
-        const y = s.y + parallaxY * s.depth;
+        const x = s.x + sway + parallaxX * s.depth;
+        const y = s.y + bob + parallaxY * s.depth;
 
         if (s.bright && !lightMode) {
           ctx.fillStyle = `rgba(${rgb}, ${alpha * 0.18})`;
