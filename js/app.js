@@ -31,6 +31,146 @@
     applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
   });
 
+  /* ---------- Starfield background ---------- */
+  (function starfield() {
+    const canvas = $("#stars");
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    const DPR = Math.min(window.devicePixelRatio || 1, 2);
+
+    let W = 0, H = 0;
+    let stars = [];
+    let meteors = [];
+    let nextMeteor = 2000 + Math.random() * 4000;
+    let parallaxX = 0, parallaxY = 0, targetPX = 0, targetPY = 0;
+
+    function resize() {
+      W = innerWidth;
+      H = innerHeight;
+      canvas.width = W * DPR;
+      canvas.height = H * DPR;
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      buildStars();
+    }
+
+    function buildStars() {
+      const count = Math.min(Math.floor((W * H) / 4500), 420);
+      stars = Array.from({ length: count }, () => ({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 0.4 + Math.random() * 1.1,
+        bright: Math.random() < 0.08,          // a few standout glowing stars
+        base: 0.25 + Math.random() * 0.75,     // base brightness
+        phase: Math.random() * Math.PI * 2,    // twinkle offset
+        twinkle: 0.4 + Math.random() * 1.6,    // twinkle speed
+        depth: 0.2 + Math.random() * 0.8,      // parallax layer
+        drift: 0.008 + Math.random() * 0.03,   // slow upward drift
+      }));
+    }
+
+    function spawnMeteor() {
+      const fromLeft = Math.random() < 0.5;
+      meteors.push({
+        x: fromLeft ? -60 : Math.random() * W,
+        y: fromLeft ? Math.random() * H * 0.4 : -40,
+        vx: 6 + Math.random() * 5,
+        vy: 3 + Math.random() * 3,
+        life: 1,
+      });
+    }
+
+    function starColor() {
+      return root.dataset.theme === "light" ? "40, 45, 80" : "255, 255, 255";
+    }
+
+    let last = performance.now();
+    function frame(now) {
+      const dt = Math.min(now - last, 50);
+      last = now;
+      const t = now / 1000;
+      const rgb = starColor();
+      const lightMode = root.dataset.theme === "light";
+
+      // Ease parallax toward mouse position
+      parallaxX += (targetPX - parallaxX) * 0.04;
+      parallaxY += (targetPY - parallaxY) * 0.04;
+
+      ctx.clearRect(0, 0, W, H);
+
+      for (const s of stars) {
+        s.y -= s.drift * (dt / 16.7);
+        if (s.y < -4) { s.y = H + 4; s.x = Math.random() * W; }
+
+        const a = s.base * (0.5 + 0.5 * Math.sin(t * s.twinkle + s.phase));
+        const alpha = lightMode ? a * 0.5 : a;
+        const x = s.x + parallaxX * s.depth;
+        const y = s.y + parallaxY * s.depth;
+
+        if (s.bright && !lightMode) {
+          ctx.fillStyle = `rgba(${rgb}, ${alpha * 0.18})`;
+          ctx.beginPath();
+          ctx.arc(x, y, s.r * 3.4, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.fillStyle = `rgba(${rgb}, ${alpha})`;
+        ctx.beginPath();
+        ctx.arc(x, y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Shooting stars
+      nextMeteor -= dt;
+      if (nextMeteor <= 0) {
+        spawnMeteor();
+        nextMeteor = 3500 + Math.random() * 6000;
+      }
+      for (let i = meteors.length - 1; i >= 0; i--) {
+        const m = meteors[i];
+        m.x += m.vx * (dt / 16.7);
+        m.y += m.vy * (dt / 16.7);
+        m.life -= 0.012 * (dt / 16.7);
+        if (m.life <= 0 || m.x > W + 80 || m.y > H + 80) {
+          meteors.splice(i, 1);
+          continue;
+        }
+        const tail = 14;
+        const grad = ctx.createLinearGradient(m.x, m.y, m.x - m.vx * tail, m.y - m.vy * tail);
+        grad.addColorStop(0, `rgba(${rgb}, ${0.85 * m.life})`);
+        grad.addColorStop(1, `rgba(${rgb}, 0)`);
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(m.x, m.y);
+        ctx.lineTo(m.x - m.vx * tail, m.y - m.vy * tail);
+        ctx.stroke();
+      }
+
+      requestAnimationFrame(frame);
+    }
+
+    window.addEventListener("resize", resize);
+    if (finePointer) {
+      window.addEventListener("mousemove", (e) => {
+        targetPX = (e.clientX / W - 0.5) * -24;
+        targetPY = (e.clientY / H - 0.5) * -16;
+      });
+    }
+
+    resize();
+    if (reducedMotion) {
+      // Static sky: draw one frame's worth of stars, no animation loop
+      const rgb = starColor();
+      for (const s of stars) {
+        ctx.fillStyle = `rgba(${rgb}, ${s.base})`;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    } else {
+      requestAnimationFrame(frame);
+    }
+  })();
+
   /* ---------- Custom cursor + spotlight ---------- */
   const dot = $(".cursor-dot");
   const ring = $(".cursor-ring");

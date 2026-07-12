@@ -5,8 +5,8 @@
 
 /* ---------- Theme tokens ---------- */
 :root {
-  --bg: #05060f;
-  --bg-soft: #0a0c1c;
+  --bg: #020204;
+  --bg-soft: #0a0a14;
   --text: #e9ebf8;
   --muted: #9aa0b8;
   --accent: #7c5cff;
@@ -17,9 +17,7 @@
   --border: rgba(255, 255, 255, 0.1);
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
   --glow: rgba(124, 92, 255, 0.35);
-  --nav-bg: rgba(5, 6, 15, 0.7);
-  --blob-opacity: 0.5;
-  --grid-line: rgba(255, 255, 255, 0.035);
+  --nav-bg: rgba(2, 2, 4, 0.7);
   --code-bg: #0d1024;
   --radius: 18px;
   --nav-h: 72px;
@@ -36,8 +34,6 @@
   --shadow: 0 20px 50px rgba(23, 26, 46, 0.12);
   --glow: rgba(124, 92, 255, 0.18);
   --nav-bg: rgba(244, 245, 251, 0.75);
-  --blob-opacity: 0.3;
-  --grid-line: rgba(23, 26, 46, 0.05);
   --code-bg: #1c1f3a;
 }
 
@@ -75,36 +71,12 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   body, a, button, input, textarea, select, label { cursor: none; }
 }
 
-/* ---------- Animated background ---------- */
-.bg {
-  position: fixed; inset: 0; z-index: -2; overflow: hidden;
+/* ---------- Animated starfield background (nevo-style) ---------- */
+#stars {
+  position: fixed; inset: 0; z-index: -2;
+  width: 100vw; height: 100vh;
   background: var(--bg);
   transition: background-color 0.5s ease;
-}
-
-.bg-grid {
-  position: absolute; inset: 0;
-  background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, #000 30%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, #000 30%, transparent 100%);
-}
-
-.blob {
-  position: absolute; border-radius: 50%;
-  filter: blur(90px); opacity: var(--blob-opacity);
-  animation: blob-drift 22s ease-in-out infinite alternate;
-}
-.blob-1 { width: 520px; height: 520px; top: -140px; left: -120px; background: #7c5cff; }
-.blob-2 { width: 460px; height: 460px; top: 30%; right: -160px; background: #00d4ff; animation-delay: -7s; animation-duration: 26s; }
-.blob-3 { width: 420px; height: 420px; bottom: -160px; left: 30%; background: #ff5c8a; animation-delay: -14s; animation-duration: 30s; }
-
-@keyframes blob-drift {
-  0%   { transform: translate(0, 0) scale(1); }
-  50%  { transform: translate(60px, -40px) scale(1.12); }
-  100% { transform: translate(-50px, 50px) scale(0.94); }
 }
 
 /* Mouse spotlight glow */
@@ -112,6 +84,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(600px circle at var(--mx, 50%) var(--my, 30%),
               var(--glow), transparent 60%);
+  opacity: 0.55;
   transition: opacity 0.4s ease;
 }
 
