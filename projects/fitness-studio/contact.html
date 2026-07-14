@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Kinetic House | AmoxDev Demo</title>
+  <meta name="description" content="Claim a free trial class at Kinetic House. Pick HIIT Burn, Power Yoga or Strength Lab — no card, no contract, no pressure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Kinetic <span class="gradient-text">House</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Free trial class</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:28px;">
+    <div class="container">
+      <span class="eyebrow">Free trial class</span>
+      <h1>Your first class is <span class="gradient-text">on us.</span></h1>
+      <p>Grab a free trial class at Kinetic House — no commitment, no pressure, just show up and see what a session actually feels like.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: studio details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>The studio</strong>
+            <span>221 Ironworks Lane, Unit 4<br />Portland, OR 97209</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">✉️</span>
+          <div>
+            <strong>Email</strong>
+            <span>train@kinetichouse.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <span>+1 (503) 555-0192</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕒</span>
+          <div>
+            <strong>Studio hours</strong>
+            <span>Mon–Fri, 5:30am – 9:00pm<br />Sat–Sun, 7:00am – 2:00pm</span>
+          </div>
+        </div>
+
+        <div class="perk-note">
+          <span>🎟️</span>
+          <span>Your trial includes a full class, a locker, a towel and a fifteen-minute movement assessment with a coach. Bring trainers and water — we'll handle the rest.</span>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80" alt="The Kinetic House studio floor with racks and cardio equipment" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: trial class form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Claim your free class</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">Tell us which session you want and we'll hold you a spot.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Jordan Blake" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="jordan@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" placeholder="(555) 123-4567" required />
+            </div>
+            <div class="field">
+              <label for="class-pref">Preferred class</label>
+              <select id="class-pref" required>
+                <option value="" selected disabled>Select a class</option>
+                <option value="hiit">HIIT Burn</option>
+                <option value="yoga">Power Yoga</option>
+                <option value="strength">Strength Lab</option>
+                <option value="any">I'm open to anything</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="goals">What are you training for?</label>
+            <textarea id="goals" rows="5" placeholder="Getting back into it, training for an event, rebuilding after an injury…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Claim my free class</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Kinetic <span class="gradient-text">House</span></span>
+          <p>A boutique fitness studio since 2019. Group classes, strength coaching and recovery — made serious, kept human.</p>
+        </div>
+        <div>
+          <h4>Classes</h4>
+          <ul>
+            <li><a href="index.html">HIIT Burn</a></li>
+            <li><a href="index.html">Power Yoga</a></li>
+            <li><a href="index.html">Strength Lab</a></li>
+            <li><a href="index.html">Personal training</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Membership</h4>
+          <ul>
+            <li><a href="index.html">Starter — $49</a></li>
+            <li><a href="index.html">Momentum — $89</a></li>
+            <li><a href="index.html">Elite — $149</a></li>
+            <li><a href="contact.html">Free trial class</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">Our coaches</a></li>
+            <li><a href="contact.html">Visit us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

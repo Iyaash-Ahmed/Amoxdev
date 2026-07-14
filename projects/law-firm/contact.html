@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Blackwood &amp; Cole | AmoxDev Demo</title>
+  <meta name="description" content="Book a confidential consultation with Blackwood & Cole. Tell us about your matter and an attorney will follow up within one business day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Blackwood <span class="gradient-text">&amp; Cole</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Book a consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:28px;">
+    <div class="container">
+      <span class="eyebrow">Schedule a consultation</span>
+      <h1>Book a <span class="gradient-text">confidential consultation.</span></h1>
+      <p>Tell us a little about your matter and one of our attorneys will follow up within one business day. Every submission is treated as strictly confidential.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: firm details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>Offices</strong>
+            <span>1180 Marquette Avenue, Suite 2200<br />Minneapolis, MN 55403</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">✉️</span>
+          <div>
+            <strong>Email</strong>
+            <span>counsel@blackwoodcole.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">📞</span>
+          <div>
+            <strong>Telephone</strong>
+            <span>+1 (612) 555-0173</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕒</span>
+          <div>
+            <strong>Hours</strong>
+            <span>Mon–Fri, 8:30am – 6:00pm CT<br />Urgent matters answered same day.</span>
+          </div>
+        </div>
+
+        <div class="privilege-note">
+          <span>🔒</span>
+          <span>Communications sent through this form are treated as privileged and confidential. Submitting an enquiry does not by itself create an attorney-client relationship.</span>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=900&q=80" alt="The downtown skyline surrounding the firm's offices at dusk" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: consultation form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Request a confidential consultation</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">No obligation to retain us, and no charge for the first conversation.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Jordan Blake" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="jordan@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" placeholder="(555) 123-4567" required />
+            </div>
+            <div class="field">
+              <label for="practice-area">Practice area</label>
+              <select id="practice-area" required>
+                <option value="" selected disabled>Select a practice area</option>
+                <option value="corporate">Corporate Law</option>
+                <option value="family">Family Law</option>
+                <option value="real-estate">Real Estate</option>
+                <option value="immigration">Immigration</option>
+                <option value="litigation">Litigation</option>
+                <option value="estate-planning">Estate Planning</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="details">Case details</label>
+            <textarea id="details" rows="6" placeholder="Briefly describe your situation — dates, parties involved, and any deadlines you're facing…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Request confidential consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Blackwood <span class="gradient-text">&amp; Cole</span></span>
+          <p>A full-service law firm founded in 2004 by two public-interest litigators. Corporate, family, real estate, immigration, litigation and estate counsel.</p>
+        </div>
+        <div>
+          <h4>Practice areas</h4>
+          <ul>
+            <li><a href="index.html">Corporate Law</a></li>
+            <li><a href="index.html">Family Law</a></li>
+            <li><a href="index.html">Real Estate</a></li>
+            <li><a href="index.html">Immigration</a></li>
+            <li><a href="index.html">Litigation</a></li>
+            <li><a href="index.html">Estate Planning</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>The firm</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">Our attorneys</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Office</h4>
+          <ul>
+            <li><a href="contact.html">1180 Marquette Ave</a></li>
+            <li><a href="contact.html">Suite 2200</a></li>
+            <li><a href="contact.html">Mon–Fri, 8:30–6:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work. Nothing here is legal advice.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

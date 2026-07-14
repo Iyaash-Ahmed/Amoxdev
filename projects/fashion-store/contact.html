@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Halden | AmoxDev Demo</title>
+  <meta name="description" content="Customer service and wholesale enquiries for Halden. Sizing swaps, late parcels or stockist requests — our team replies within one business day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Hal<span class="gradient-text">den</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="index.html#new-arrivals" class="nav-cta">Shop the drop</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:32px;">
+    <div class="container">
+      <span class="eyebrow">Customer service &amp; wholesale</span>
+      <h1>Order trouble? Bulk order?<br /><span class="gradient-text">We'll sort it out.</span></h1>
+      <p>Whether it's a sizing swap, a late parcel or a wholesale enquiry for your boutique, our support team replies within one business day.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>Studio &amp; showroom</strong>
+            <span>218 SE Alder Street, Unit 4<br />Portland, OR 97214</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">✉️</span>
+          <div>
+            <strong>Customer service</strong>
+            <span>help@halden.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🏷️</span>
+          <div>
+            <strong>Wholesale &amp; stockists</strong>
+            <span>wholesale@halden.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕒</span>
+          <div>
+            <strong>Support hours</strong>
+            <span>Mon–Fri, 9:00am – 5:30pm PT<br />We reply within one business day.</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">↩️</span>
+          <div>
+            <strong>Returns</strong>
+            <span>30 days, free, no questions asked.<br />Label included in every parcel.</span>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="The Halden showroom interior, with folded knitwear and styled rails" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Send us a message</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">One inbox for orders, sizing and wholesale — a human reads every one.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Riley Chen" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="riley@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="order-number">Order number (if applicable)</label>
+              <input type="text" id="order-number" placeholder="HLD-104829" />
+            </div>
+            <div class="field">
+              <label for="inquiry-type">What can we help with?</label>
+              <select id="inquiry-type" required>
+                <option value="">Select an option</option>
+                <option value="order">Order issue / returns</option>
+                <option value="sizing">Sizing &amp; product question</option>
+                <option value="wholesale">Wholesale &amp; stockist enquiry</option>
+                <option value="press">Press &amp; partnerships</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="6" placeholder="Tell us a bit more…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Hal<span class="gradient-text">den</span></span>
+          <p>Small-batch contemporary fashion, designed on a phone screen and made in named factories. Founded in Portland, 2019.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="index.html#new-arrivals">New arrivals</a></li>
+            <li><a href="index.html#new-arrivals">Women</a></li>
+            <li><a href="index.html#new-arrivals">Men</a></li>
+            <li><a href="index.html#new-arrivals">Sale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">Sourcing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Wholesale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="contact.html">Shipping &amp; returns</a></li>
+            <li><a href="contact.html">Size guide</a></li>
+            <li><a href="contact.html">Track an order</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

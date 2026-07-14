@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulsegrid — Real-Time Product Analytics | AmoxDev Demo</title>
+  <meta name="description" content="Pulsegrid turns raw event data into real-time dashboards your whole team actually opens — live metrics, custom views, an open API and alerts that reach Slack before your standup does." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Pulse<span class="gradient-text">grid</span></span>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Request a demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="demo-badge">Project demo — built by AmoxDev</span>
+        <span class="eyebrow">Real-time product analytics</span>
+        <h1>Analytics your whole team<br /><span class="gradient-text">actually opens.</span></h1>
+        <p class="lede">Pulsegrid turns raw event data into dashboards people check before their first coffee — sub-second metrics, shareable views, and alerts that reach Slack before your standup does.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Request a demo</a>
+          <a class="btn btn-ghost" href="about.html">Meet the team</a>
+        </div>
+        <p class="hero-note"><strong>48B events a day</strong> · 14-day trial · no credit card</p>
+      </div>
+
+      <figure class="hero-figure is-mock">
+        <!-- Pure HTML/CSS product mockup -->
+        <div class="app-window">
+          <div class="aw-chrome">
+            <span class="aw-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="aw-url"><span class="lock" aria-hidden="true">🔒</span>app.pulsegrid.io/w/acme/product-overview</span>
+          </div>
+
+          <div class="aw-body">
+            <div class="aw-topbar">
+              <div>
+                <span class="aw-crumb">Workspaces / Acme Inc.</span>
+                <h3>Product overview</h3>
+              </div>
+              <div class="aw-tools">
+                <span class="aw-chip">Last 7 days</span>
+                <span class="aw-chip live"><i class="pulse"></i>Live</span>
+              </div>
+            </div>
+
+            <div class="kpi-row">
+              <div class="kpi">
+                <span>Active users</span>
+                <strong>12,400</strong>
+                <em class="up">▲ 8.2%</em>
+              </div>
+              <div class="kpi">
+                <span>Uptime</span>
+                <strong>99.98%</strong>
+                <em class="up">▲ 0.01%</em>
+              </div>
+              <div class="kpi">
+                <span>API calls / day</span>
+                <strong>2.1M</strong>
+                <em class="up">▲ 12.4%</em>
+              </div>
+              <div class="kpi">
+                <span>Avg load</span>
+                <strong>240ms</strong>
+                <em class="down">▼ 34ms</em>
+              </div>
+            </div>
+
+            <div class="aw-chart">
+              <div class="chart-head">
+                <strong>Events processed<span class="sub">last 7 days</span></strong>
+                <div class="legend">
+                  <span class="lg-a">Web SDK</span>
+                  <span class="lg-b">API</span>
+                </div>
+              </div>
+              <div class="bars">
+                <div class="bar-col"><span class="bar b-a" style="height:46%"></span><span class="bar b-b" style="height:18%"></span></div>
+                <div class="bar-col"><span class="bar b-a" style="height:58%"></span><span class="bar b-b" style="height:22%"></span></div>
+                <div class="bar-col"><span class="bar b-a" style="height:51%"></span><span class="bar b-b" style="height:26%"></span></div>
+                <div class="bar-col"><span class="bar b-a" style="height:70%"></span><span class="bar b-b" style="height:20%"></span></div>
+                <div class="bar-col"><span class="bar b-a" style="height:63%"></span><span class="bar b-b" style="height:30%"></span></div>
+                <div class="bar-col"><span class="bar b-a" style="height:34%"></span><span class="bar b-b" style="height:14%"></span></div>
+                <div class="bar-col"><span class="bar b-a" style="height:41%"></span><span class="bar b-b" style="height:17%"></span></div>
+              </div>
+              <div class="bar-axis">
+                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <div>
+            <strong>Streaming now</strong>
+            <span>Last event 0.4s ago</span>
+          </div>
+        </div>
+
+        <figcaption class="figure-tag">A live Pulsegrid workspace — no nightly batch job, no stale numbers.</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <!-- ================= TRUST BAR ================= -->
+  <section class="trustbar">
+    <div class="container">
+      <p>Powering product teams at</p>
+      <div class="logos">
+        <span>Northbeam</span>
+        <span>VELLUM</span>
+        <span>Cartwheel</span>
+        <span>Orbital&nbsp;Labs</span>
+        <span>Finhaus</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stat-strip reveal">
+      <div class="stat"><strong>6,200+</strong><span>Teams onboarded</span></div>
+      <div class="stat"><strong>48B</strong><span>Events processed / day</span></div>
+      <div class="stat"><strong>99.98%</strong><span>Platform uptime</span></div>
+      <div class="stat"><strong>35+</strong><span>Native integrations</span></div>
+    </div>
+  </div>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">What's inside</p>
+      <h2 class="section-title reveal">Built for teams who <span class="gradient-text">live in their metrics</span></h2>
+
+      <div class="grid grid-3">
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="A live analytics dashboard on a laptop screen" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">⚡</span>
+          <div class="body">
+            <h3>Real-time analytics</h3>
+            <p>Event streams land in your dashboard in under a second — no more refreshing a report built from last night's batch.</p>
+            <span class="more">Explore streaming</span>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="A custom metrics dashboard with charts and tables" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">🧩</span>
+          <div class="body">
+            <h3>Custom dashboards</h3>
+            <p>Drag-and-drop widgets, unlimited saved views, and pinned metrics that match the way your role actually works.</p>
+            <span class="more">Explore the builder</span>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="An engineer writing code against the Pulsegrid API" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">🔌</span>
+          <div class="body">
+            <h3>API access</h3>
+            <p>REST and GraphQL endpoints plus signed webhooks, so your own product can read — and react to — Pulsegrid data.</p>
+            <span class="more">Explore the API</span>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="A product team reviewing metrics together in a meeting" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">👥</span>
+          <div class="body">
+            <h3>Team collaboration</h3>
+            <p>Comment directly on a chart, share a workspace with one link, and keep access tight with granular roles.</p>
+            <span class="more">Explore workspaces</span>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="An on-call engineer responding to an alert at night" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">🔔</span>
+          <div class="body">
+            <h3>Smart alerts</h3>
+            <p>Threshold and anomaly alerts routed to Slack, email or PagerDuty — so you hear it from us, not from a customer.</p>
+            <span class="more">Explore alerting</span>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=800&q=80" alt="A spreadsheet export open on a laptop" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">📤</span>
+          <div class="body">
+            <h3>One-click exports</h3>
+            <p>Scheduled CSV and PDF exports, plus native connectors for Looker, Tableau and Google Sheets. Your data stays yours.</p>
+            <span class="more">Explore exports</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CASE STUDY ================= -->
+  <section class="section" style="background:var(--bg-soft)">
+    <div class="container">
+      <p class="section-eyebrow reveal">Customer story</p>
+      <div class="split reveal">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80" alt="A Northbeam engineer working through product metrics on a laptop" loading="lazy" />
+        </div>
+        <div class="split-copy">
+          <h2>How Northbeam cut time-to-insight<br />from 3 days to 3 minutes</h2>
+          <p>Northbeam's growth team filed a ticket every time they needed a new chart, then waited for data engineering to get to it. Two weeks after switching to Pulsegrid, they hadn't filed one.</p>
+          <ul class="result-list">
+            <li>Migrated 40 legacy reports in a single sprint</li>
+            <li>Dashboard load times down from 40 seconds to 240ms</li>
+            <li>Anomaly alerts caught a checkout regression in 90 seconds</li>
+            <li>Zero data-engineering tickets for self-serve charts since launch</li>
+          </ul>
+          <a class="btn btn-primary" href="contact.html">Talk to sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHANGELOG ================= -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Always shipping</p>
+      <h2 class="section-title reveal">Fresh from the <span class="gradient-text">changelog</span></h2>
+
+      <div class="changelog-grid">
+        <div class="card release-list reveal">
+          <article class="release">
+            <div>
+              <span class="ver">v3.4</span>
+              <span class="date">Jul 2, 2026</span>
+            </div>
+            <div>
+              <div class="tags"><span class="tag new">New</span><span class="tag improved">Improved</span></div>
+              <ul>
+                <li><strong>Cohort retention charts</strong> — track weekly and monthly retention curves natively.</li>
+                <li>CSV exports are up to 4× faster on workspaces above 100M events.</li>
+                <li>Slack alert digests: batch low-priority alerts into one hourly message.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="release">
+            <div>
+              <span class="ver">v3.3</span>
+              <span class="date">Jun 11, 2026</span>
+            </div>
+            <div>
+              <div class="tags"><span class="tag new">New</span><span class="tag fixed">Fixed</span></div>
+              <ul>
+                <li><strong>Pivot-table dashboard builder</strong> — group, filter and drill down without SQL.</li>
+                <li>Dark mode for embedded charts, inherited from the host page.</li>
+                <li>Fixed a timezone drift on scheduled exports for UTC+13 workspaces.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="release">
+            <div>
+              <span class="ver">v3.2</span>
+              <span class="date">May 20, 2026</span>
+            </div>
+            <div>
+              <div class="tags"><span class="tag security">Security</span><span class="tag new">New</span></div>
+              <ul>
+                <li><strong>SOC 2 Type II report published</strong> — available to all customers on request.</li>
+                <li>Added Segment and RudderStack connectors to the integrations catalogue.</li>
+                <li>Scoped API keys: read-only tokens per workspace.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="release">
+            <div>
+              <span class="ver">v3.1</span>
+              <span class="date">Apr 28, 2026</span>
+            </div>
+            <div>
+              <div class="tags"><span class="tag improved">Improved</span></div>
+              <ul>
+                <li>Median dashboard load down from 340ms to <strong>240ms</strong> across all regions.</li>
+                <li>GraphQL schema now covers every REST endpoint.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <aside class="card docs-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80" alt="Pulsegrid API documentation open on a developer's screen" loading="lazy" /></div>
+          <div class="body">
+            <h3>Docs hub</h3>
+            <p>Every endpoint, webhook and dashboard recipe lives in the Pulsegrid docs hub — quickstarts for engineers, playbooks for analysts, and an API reference kept in lockstep with each release.</p>
+            <div class="code"><span class="k">POST</span> /v3/events
+<span class="k">Authorization:</span> Bearer <span class="s">pg_live_…</span>
+{ <span class="s">"event"</span>: <span class="s">"checkout_completed"</span> }</div>
+            <div class="btn-row" style="justify-content:flex-start;margin-top:20px;">
+              <a class="btn btn-ghost" href="contact.html">Get docs access</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section" style="background:var(--bg-soft)">
+    <div class="container">
+      <p class="section-eyebrow reveal">Testimonials</p>
+      <h2 class="section-title reveal">What teams say <span class="gradient-text">after the migration</span></h2>
+
+      <div class="grid grid-2">
+        <div class="card quote-card reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+          <blockquote>"Our old stack took 40 seconds to draw one chart. Pulsegrid draws twelve in under a second. The growth team stopped asking us for reports entirely — they just build them."</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="" loading="lazy" />
+            <div>
+              <strong>Elias Vance</strong>
+              <span>VP Engineering, Northbeam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card quote-card reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+          <blockquote>"The anomaly alert hit Slack ninety seconds after our checkout started failing. We'd shipped the fix before a single customer emailed us. That alone paid for the year."</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="" loading="lazy" />
+            <div>
+              <strong>Priya Raman</strong>
+              <span>Head of Product, Cartwheel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img class="bg" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" />
+        <div class="inner">
+          <h2>See your data move in real time.</h2>
+          <p>Twenty minutes, your own data sources, no generic slide deck. We'll build the workspace live on the call.</p>
+          <a class="btn btn-primary" href="contact.html">Book a live demo</a>
+          <p class="fine">14-day trial · no credit card · SOC 2 Type II</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Pulse<span class="gradient-text">grid</span></span>
+          <p>Real-time product analytics for teams who'd rather look at their metrics than wait for them. Founded in 2019.</p>
+          <span class="footer-status"><span class="dot"></span>All systems operational — 99.98% uptime</span>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html">Real-time analytics</a></li>
+            <li><a href="index.html">Custom dashboards</a></li>
+            <li><a href="index.html">Smart alerts</a></li>
+            <li><a href="index.html">Exports &amp; connectors</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="index.html">API reference</a></li>
+            <li><a href="index.html">Docs hub</a></li>
+            <li><a href="index.html">Changelog</a></li>
+            <li><a href="contact.html">Status page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">Our team</a></li>
+            <li><a href="contact.html">Request a demo</a></li>
+            <li><a href="contact.html">Talk to sales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

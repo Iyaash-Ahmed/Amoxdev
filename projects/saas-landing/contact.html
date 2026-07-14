@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Loopwork | AmoxDev Demo</title>
+  <meta name="description" content="Book a 20-minute Loopwork walkthrough — we'll map one real workflow from your team live on the call, no slides required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Loop<span class="gradient-text">work</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Start free trial</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:32px;">
+    <div class="container">
+      <span class="eyebrow">Talk to sales</span>
+      <h1>Let's automate your <span class="gradient-text">first workflow.</span></h1>
+      <p>Book a 20-minute walkthrough — we'll map one real workflow from your team live on the call, no slides required.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>Head office</strong>
+            <span>1120 Union Street, Floor 4<br />Seattle, WA 98101</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">✉️</span>
+          <div>
+            <strong>Sales</strong>
+            <span>sales@loopwork.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <span>+1 (206) 555-0139</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕒</span>
+          <div>
+            <strong>Support hours</strong>
+            <span>Mon–Fri, 7:00am – 7:00pm PT<br />Priority and Scale plans include 24/7 on-call.</span>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=900&q=80" alt="The Seattle skyline near Loopwork's head office" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Request a demo</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">Twenty minutes, one real workflow, zero slides. Bring the process that breaks most often.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Casey Nolan" required />
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" placeholder="casey@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" placeholder="Company name" />
+            </div>
+            <div class="field">
+              <label for="team-size">Team size</label>
+              <select id="team-size">
+                <option value="1-10">1–10</option>
+                <option value="11-50">11–50</option>
+                <option value="51-200">51–200</option>
+                <option value="200+">200+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="plan">Plan you're considering</label>
+            <select id="plan">
+              <option>Starter</option>
+              <option>Growth</option>
+              <option>Scale</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">What would you like to automate first?</label>
+            <textarea id="message" rows="6" placeholder="Tell us about the process…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Request demo</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Loop<span class="gradient-text">work</span></span>
+          <p>Workflow automation for operations teams who are tired of finding out a process broke three days later. Founded 2020.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html">Workflow Builder</a></li>
+            <li><a href="index.html">Analytics Dashboard</a></li>
+            <li><a href="index.html">Integrations</a></li>
+            <li><a href="index.html">Audit Log</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">The team</a></li>
+            <li><a href="contact.html">Contact sales</a></li>
+            <li><a href="contact.html">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Plans</h4>
+          <ul>
+            <li><a href="index.html">Starter</a></li>
+            <li><a href="index.html">Growth</a></li>
+            <li><a href="index.html">Scale</a></li>
+            <li><a href="contact.html">Free trial</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

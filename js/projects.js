@@ -76,6 +76,14 @@
     if (valid) el.href = url;
   }
 
+  /* Clicking a card goes straight to that project's demo site.
+     Projects without a live demo still fall back to the preview modal. */
+  function openProject(project) {
+    const url = project.liveUrl;
+    if (url && url !== "#") window.open(url, "_blank", "noopener");
+    else openModal(project);
+  }
+
   function closeModal() {
     modal.classList.remove("open");
     document.body.classList.remove("modal-open");
@@ -173,7 +181,7 @@
     grid.innerHTML = pageItems
       .map(
         (p, i) => `
-      <article class="project-card glass" data-id="${p.id}" data-tilt style="--d:${i * 0.08}s" tabindex="0" aria-label="Open preview of ${escapeHtml(p.title)}">
+      <article class="project-card glass" data-id="${p.id}" data-tilt style="--d:${i * 0.08}s" tabindex="0" aria-label="Open the ${escapeHtml(p.title)} demo site">
         <div class="project-media">
           ${p.featured ? '<span class="featured-badge">★ Featured</span>' : ""}
           <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" loading="lazy" />
@@ -204,11 +212,11 @@
       if (window.__makeTilt) window.__makeTilt(card);
 
       const project = state.projects.find((p) => String(p.id) === card.dataset.id);
-      card.addEventListener("click", () => openModal(project));
+      card.addEventListener("click", () => openProject(project));
       card.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
-          openModal(project);
+          openProject(project);
         }
       });
     });

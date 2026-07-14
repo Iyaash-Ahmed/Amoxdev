@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Ember &amp; Oak | AmoxDev Demo</title>
+  <meta name="description" content="The full Ember & Oak menu — starters, main courses, desserts and drinks, nearly all of it grilled, smoked or roasted over oak coals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Reserve a table</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= PAGE HEAD ================= -->
+  <header class="page-head">
+    <div class="container">
+      <span class="demo-badge">Project demo — built by AmoxDev</span>
+      <span class="eyebrow">The full menu</span>
+      <h1>Twenty-four dishes.<br /><span class="gradient-text">One oak fire.</span></h1>
+      <p class="lede">Starters, mains, desserts and drinks — almost all of it grilled, smoked or roasted over coals. The board changes with what the farms send us, so treat this as tonight's intention rather than a promise.</p>
+      <div class="menu-notes">
+        <span><strong>🔥</strong> Cooked over oak</span>
+        <span><strong>🌱</strong> Vegetarian marked</span>
+        <span>Menu changes weekly</span>
+        <span>Allergens? Just ask your server</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= CATEGORY TABS ================= -->
+  <div class="menu-tabs" id="menuTabs">
+    <div class="container">
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="starters">Starters</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="mains">Main Course</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="desserts">Desserts</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="drinks">Drinks</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= STARTERS ================= -->
+  <section class="menu-cat" id="starters" data-cat="starters">
+    <div class="container">
+      <div class="cat-head reveal">
+        <h2 class="section-title">Starters</h2>
+        <span class="cat-note">Small plates — made for the middle of the table</span>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Over the coals</span>
+            <img src="https://images.unsplash.com/photo-1470119693884-47d3a1d1f180?auto=format&fit=crop&w=800&q=80" alt="Corn cobs charring over an open flame until blistered and blackened" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Ember-Charred Corn</h3>
+              <span class="price">$9</span>
+            </div>
+            <p>Blistered on the coals, smoked paprika butter, aged cheese, lime.</p>
+            <div class="tags"><span>Vegetarian</span><span>Gluten free</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=800&q=80" alt="Grilled sourdough slices topped with tomato and herbs on a wooden board" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Grilled Sourdough &amp; Marrow Butter</h3>
+              <span class="price">$10</span>
+            </div>
+            <p>Fire-toasted sourdough, roasted bone marrow butter, burnt onion salt.</p>
+            <div class="tags"><span>Serves 2</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=800&q=80" alt="A bowl of roasted squash soup finished with cream and toasted seeds" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Fire-Roasted Squash Soup</h3>
+              <span class="price">$11</span>
+            </div>
+            <p>Halloway Farm squash roasted in the embers, toasted seeds, crème fraîche.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Vegetarian</span>
+            <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=800&q=80" alt="Roasted beet and walnut salad with whipped goat cheese in a shallow bowl" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Roasted Beet &amp; Walnut Salad</h3>
+              <span class="price">$14</span>
+            </div>
+            <p>Whipped goat cheese, candied walnut, sherry vinaigrette.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80" alt="Golden fried calamari served with a dark dipping sauce" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Coal-Blistered Calamari</h3>
+              <span class="price">$16</span>
+            </div>
+            <p>Dockside Fish Co. squid, charred lemon, smoked aioli, chilli.</p>
+            <div class="tags"><span>Seafood</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">To share</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="A spread of cured meats and small plates laid out on a rustic table" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Oak-Smoked Charcuterie</h3>
+              <span class="price">$18</span>
+            </div>
+            <p>House-smoked meats, Kestrel Creek cheese, pickles, warm flatbread.</p>
+            <div class="tags"><span>Serves 2–3</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN COURSE ================= -->
+  <section class="menu-cat" id="mains" data-cat="mains" style="background:var(--bg-soft)">
+    <div class="container">
+      <div class="cat-head reveal">
+        <h2 class="section-title">Main Course</h2>
+        <span class="cat-note">Every one of these meets the fire</span>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Signature</span>
+            <img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?auto=format&fit=crop&w=800&q=80" alt="Hand-rolled tagliatelle with whipped burrata, served with red wine" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Charred Fig &amp; Burrata Pasta</h3>
+              <span class="price">$22</span>
+            </div>
+            <p>Hand-rolled tagliatelle, blistered figs, whipped burrata, brown butter.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">8-hour smoke</span>
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=80" alt="Slow-smoked lamb shoulder, sliced and resting on a wooden board" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Smoked Lamb Shoulder</h3>
+              <span class="price">$28</span>
+            </div>
+            <p>Slow-cooked eight hours over oak, salsa verde, charred flatbread.</p>
+            <div class="tags"><span>Gluten free option</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="Cedar-plank salmon fillet plated with fennel slaw and citrus butter" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Cedar-Plank Salmon</h3>
+              <span class="price">$26</span>
+            </div>
+            <p>Alder-smoked salmon, fennel slaw, citrus beurre blanc.</p>
+            <div class="tags"><span>Seafood</span><span>Gluten free</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Coal-fired</span>
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=80" alt="A thick-cut ribeye steak sliced on a plate with fries" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Oak-Grilled Ribeye</h3>
+              <span class="price">$34</span>
+            </div>
+            <p>Forty-day aged, seared over coals, bone marrow butter, dripping fries.</p>
+            <div class="tags"><span>For two: $62</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80" alt="A pan of linguine tossed with prawns, tomatoes and herbs" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Oak-Fired Prawn Linguine</h3>
+              <span class="price">$25</span>
+            </div>
+            <p>Grilled prawns, smoked tomato, garlic, chilli, hand-cut linguine.</p>
+            <div class="tags"><span>Seafood</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Wood-fired margherita pizza with blistered crust on a timber board" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Wood-Fired Margherita</h3>
+              <span class="price">$18</span>
+            </div>
+            <p>San Marzano tomato, fior di latte, basil, first-press olive oil.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DESSERTS ================= -->
+  <section class="menu-cat" id="desserts" data-cat="desserts">
+    <div class="container">
+      <div class="cat-head reveal">
+        <h2 class="section-title">Desserts</h2>
+        <span class="cat-note">The oven is still warm — we may as well use it</span>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Signature</span>
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80" alt="Burnt honey panna cotta with warm honey poured over the top" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Burnt Honey Panna Cotta</h3>
+              <span class="price">$11</span>
+            </div>
+            <p>Torched honeycomb, sea salt, toasted almond.</p>
+            <div class="tags"><span>Vegetarian</span><span>Gluten free</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="A dark chocolate dessert layered in a glass jar with cream" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Dark Chocolate &amp; Sea Salt Pot</h3>
+              <span class="price">$12</span>
+            </div>
+            <p>Bitter chocolate, smoked cream, olive oil, flaked salt.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80" alt="Griddled brioche stacked with berries, banana and cream" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Griddled Brioche &amp; Berries</h3>
+              <span class="price">$10</span>
+            </div>
+            <p>Butter-griddled brioche, Bramble &amp; Rye berries, vanilla cream.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=800&q=80" alt="Blackberry sorbet bars on a wooden board with fresh berries" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Blackberry &amp; Thyme Sorbet</h3>
+              <span class="price">$9</span>
+            </div>
+            <p>Hedgerow blackberries, wood-smoked thyme, nothing else.</p>
+            <div class="tags"><span>Vegan</span><span>Gluten free</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?auto=format&fit=crop&w=800&q=80" alt="Stacked doughnuts glazed with dark chocolate" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Smoked Chocolate Doughnuts</h3>
+              <span class="price">$9</span>
+            </div>
+            <p>Three warm doughnuts, smoked chocolate sauce, cinnamon sugar.</p>
+            <div class="tags"><span>Vegetarian</span><span>Serves 2</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="Cold brew coffee poured over ice cream in a tall glass" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Cold-Brew Affogato</h3>
+              <span class="price">$8</span>
+            </div>
+            <p>Smoked vanilla ice cream drowned in Kestrel Creek cold brew.</p>
+            <div class="tags"><span>Vegetarian</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DRINKS ================= -->
+  <section class="menu-cat" id="drinks" data-cat="drinks" style="background:var(--bg-soft)">
+    <div class="container">
+      <div class="cat-head reveal">
+        <h2 class="section-title">Drinks</h2>
+        <span class="cat-note">We smoke the glass, not just the food</span>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Signature</span>
+            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=80" alt="A whiskey old fashioned being poured over ice with an orange peel" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Oak-Smoked Old Fashioned</h3>
+              <span class="price">$14</span>
+            </div>
+            <p>Rye, burnt sugar, orange oil, served under an oak-smoked glass.</p>
+            <div class="tags"><span>Cocktail</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="A dark negroni cocktail garnished with rosemary on a bar top" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Ember Negroni</h3>
+              <span class="price">$13</span>
+            </div>
+            <p>Gin, campari, sweet vermouth, charred rosemary.</p>
+            <div class="tags"><span>Cocktail</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=800&q=80" alt="A dark berry cocktail garnished with dried citrus and blackberries" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Blackberry Smoke Sour</h3>
+              <span class="price">$13</span>
+            </div>
+            <p>Bourbon, hedgerow blackberry, lemon, a lick of smoke.</p>
+            <div class="tags"><span>Cocktail</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80" alt="Bright citrus cocktails served in coupe glasses" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Charred Citrus Margarita</h3>
+              <span class="price">$12</span>
+            </div>
+            <p>Tequila, grilled lime, agave, smoked salt rim.</p>
+            <div class="tags"><span>Cocktail</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Farm partner</span>
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80" alt="A tall glass of amber cider over ice with a slice of lime" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Ottersby Orchard Cider</h3>
+              <span class="price">$8</span>
+            </div>
+            <p>Dry-pressed from windfall apples nine miles up the road.</p>
+            <div class="tags"><span>Gluten free</span></div>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">No alcohol</span>
+            <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=800&q=80" alt="A berry soda garnished with mint and fresh strawberries" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Bramble &amp; Rye Soda</h3>
+              <span class="price">$6</span>
+            </div>
+            <p>Pressed berries, burnt honey syrup, soda, mint from the yard.</p>
+            <div class="tags"><span>Alcohol free</span><span>Vegan</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img class="bg" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" />
+        <div class="inner">
+          <h2>Hungry yet?</h2>
+          <p>Twenty-eight seats, one seating a night, and a menu that changes with the harvest. Reserve yours before the coals are lit.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="contact.html">Book a reservation</a>
+            <a class="btn btn-ghost" href="gallery.html">See the gallery</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+          <p>A wood-fired, farm-to-table kitchen in the Dockside Quarter. Twenty-eight seats, twelve farms, one oak oven. Open since 2016.</p>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="menu.html#starters">Starters</a></li>
+            <li><a href="menu.html#mains">Main course</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+            <li><a href="menu.html#drinks">Drinks</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li><a href="contact.html">Reservations</a></li>
+            <li><a href="index.html#menu">Hours &amp; location</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Large parties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">The kitchen</a></li>
+            <li><a href="about.html">Farm partners</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+  <script src="reveal.js"></script>
+</body>
+</html>

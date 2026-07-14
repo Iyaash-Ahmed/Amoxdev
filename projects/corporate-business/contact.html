@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Meridian &amp; Co. | AmoxDev Demo</title>
+  <meta name="description" content="Book a free 30-minute consultation with Meridian & Co. Offices in Chicago, Austin and Toronto." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Meridian <span class="gradient-text">&amp; Co.</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Book a call</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:32px;">
+    <div class="container">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Tell us where it <span class="gradient-text">hurts.</span></h1>
+      <p>Book a free 30-minute consultation. We'll listen, ask hard questions, and tell you honestly whether we can move the needle.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>Head office</strong>
+            <span>412 W Kinzie Street, Suite 900<br />Chicago, IL 60654</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">✉️</span>
+          <div>
+            <strong>Email</strong>
+            <span>hello@meridian-co.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <span>+1 (312) 555-0148</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕒</span>
+          <div>
+            <strong>Hours</strong>
+            <span>Mon–Fri, 8:30am – 6:00pm CT<br />We reply within one business day.</span>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=900&q=80" alt="Aerial view of the Chicago river district near our office" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Request a consultation</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">No pitch deck, no obligation — just a conversation about the problem.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Jordan Blake" required />
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" placeholder="jordan@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" placeholder="Company name" />
+            </div>
+            <div class="field">
+              <label for="service">What do you need?</label>
+              <select id="service">
+                <option>Growth Strategy</option>
+                <option>Operations Consulting</option>
+                <option>M&amp;A Advisory</option>
+                <option>Financial Modelling</option>
+                <option>Leadership Coaching</option>
+                <option>SEO &amp; Positioning</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">What are you looking to solve?</label>
+            <textarea id="message" rows="6" placeholder="Tell us about the challenge — the messier the better…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Request consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Meridian <span class="gradient-text">&amp; Co.</span></span>
+          <p>Strategy and operations consulting for mid-market companies. Founded 2011 by operators, not career consultants.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html">Growth Strategy</a></li>
+            <li><a href="index.html">Operations</a></li>
+            <li><a href="index.html">M&amp;A Advisory</a></li>
+            <li><a href="index.html">Financial Modelling</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">Our team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Offices</h4>
+          <ul>
+            <li><a href="contact.html">Chicago, IL</a></li>
+            <li><a href="contact.html">Austin, TX</a></li>
+            <li><a href="contact.html">Toronto, ON</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

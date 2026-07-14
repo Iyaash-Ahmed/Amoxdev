@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservations — Ember &amp; Oak | AmoxDev Demo</title>
+  <meta name="description" content="Book a table at Ember & Oak. Our host confirms every reservation by email. 56 Kestrel Lane, Dockside Quarter — parties over 10, please call." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="#reserve" class="nav-cta">Reserve a table</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:32px;">
+    <div class="container">
+      <span class="eyebrow">Book a table</span>
+      <h1>Save yourself <span class="gradient-text">a phone call.</span></h1>
+      <p>Fill in the details below and our host will confirm your table by email. For parties larger than 10, please call us directly.</p>
+    </div>
+  </header>
+
+  <section class="section" id="reserve" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>Find us</strong>
+            <span>56 Kestrel Lane, Dockside Quarter<br />Five minutes' walk from Dockside Tram Stop</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <span>(555) 019-2847<br />Parties over 10, please call.</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕐</span>
+          <div>
+            <strong>Opening hours</strong>
+            <span>Tue – Thu: 5:00pm – 10:00pm<br />
+            Fri – Sat: 5:00pm – 11:00pm<br />
+            Sun: 4:00pm – 9:00pm<br />
+            Monday: Closed</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🚗</span>
+          <div>
+            <strong>Parking</strong>
+            <span>Street parking is free after 6pm.</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🔥</span>
+          <div>
+            <strong>Good to know</strong>
+            <span>The menu changes with the harvest — tell us about allergies and we'll work around them.</span>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=80" alt="The Dockside Quarter street where Ember &amp; Oak sits" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: reservation form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Request a reservation</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">Twenty-eight seats, one seating a night. We'll confirm by email within a few hours.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Nadia Osei" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="nadia@email.com" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" placeholder="(555) 019-2847" required />
+          </div>
+
+          <div class="form-row three">
+            <div class="field">
+              <label for="date">Date</label>
+              <input type="date" id="date" required />
+            </div>
+            <div class="field">
+              <label for="time">Preferred time</label>
+              <input type="time" id="time" required />
+            </div>
+            <div class="field">
+              <label for="party-size">Party size</label>
+              <input type="number" id="party-size" min="1" max="20" placeholder="2" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="requests">Special requests</label>
+            <textarea id="requests" rows="5" placeholder="Allergies, dietary needs, celebrations…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Request reservation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+          <p>A wood-fired, farm-to-table kitchen in the Dockside Quarter. Twenty-eight seats, twelve farms, one oak oven. Open since 2016.</p>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="menu.html#starters">Starters</a></li>
+            <li><a href="menu.html#mains">Main course</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+            <li><a href="menu.html#drinks">Drinks</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li><a href="contact.html">Reservations</a></li>
+            <li><a href="index.html#menu">Hours &amp; location</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Large parties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">The kitchen</a></li>
+            <li><a href="about.html">Farm partners</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

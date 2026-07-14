@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request a Demo — Pulsegrid | AmoxDev Demo</title>
+  <meta name="description" content="Request a 20-minute Pulsegrid demo or talk to sales. We'll build a live workspace around your own data sources — no generic slide deck." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Pulse<span class="gradient-text">grid</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Request a demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:32px;">
+    <div class="container">
+      <span class="eyebrow">Request a demo</span>
+      <h1>See your <span class="gradient-text">metrics live</span> in 20 minutes.</h1>
+      <p>Tell us about your team and we'll walk you through a Pulsegrid workspace built around your own data sources — no generic slide deck, no sales theatre.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico" aria-hidden="true">💬</span>
+          <div>
+            <strong>Talk to sales</strong>
+            <span>sales@pulsegrid.example<br />For pricing, security reviews and volume plans.</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico" aria-hidden="true">🛟</span>
+          <div>
+            <strong>Support</strong>
+            <span>support@pulsegrid.example<br />Answered by the engineers who built it.</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico" aria-hidden="true">📍</span>
+          <div>
+            <strong>HQ</strong>
+            <span>119 E 6th Street, Suite 400<br />Austin, TX 78701 — remote-first</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico" aria-hidden="true">🕒</span>
+          <div>
+            <strong>Response time</strong>
+            <span>Under one business day.<br />Demos usually booked within 48 hours.</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico" aria-hidden="true">🟢</span>
+          <div>
+            <strong>Platform status</strong>
+            <span>All systems operational — 99.98% uptime over the last 90 days.</span>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=900&q=80" alt="Aerial view of the downtown district where the Pulsegrid office sits" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Request a demo</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">Twenty minutes, your data sources, a real workspace at the end of it.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Riley Chen" required />
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" placeholder="riley@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" placeholder="Company name" required />
+            </div>
+            <div class="field">
+              <label for="team-size">Team size</label>
+              <select id="team-size" required>
+                <option value="" selected disabled>Select team size</option>
+                <option value="1-10">1–10</option>
+                <option value="11-50">11–50</option>
+                <option value="51-200">51–200</option>
+                <option value="201-1000">201–1,000</option>
+                <option value="1000+">1,000+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">What do you want to track?</label>
+            <textarea id="message" rows="6" placeholder="Tell us about your product, data sources, or team goals…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Request a demo</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img class="bg" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" />
+        <div class="inner">
+          <h2>Would rather just try it?</h2>
+          <p>Start a 14-day trial and pipe your first events in this afternoon. The quickstart takes about ten minutes.</p>
+          <a class="btn btn-primary" href="index.html">Explore the product</a>
+          <p class="fine">14-day trial · no credit card · SOC 2 Type II</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Pulse<span class="gradient-text">grid</span></span>
+          <p>Real-time product analytics for teams who'd rather look at their metrics than wait for them. Founded in 2019.</p>
+          <span class="footer-status"><span class="dot"></span>All systems operational — 99.98% uptime</span>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html">Real-time analytics</a></li>
+            <li><a href="index.html">Custom dashboards</a></li>
+            <li><a href="index.html">Smart alerts</a></li>
+            <li><a href="index.html">Exports &amp; connectors</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="index.html">API reference</a></li>
+            <li><a href="index.html">Docs hub</a></li>
+            <li><a href="index.html">Changelog</a></li>
+            <li><a href="contact.html">Status page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">Our team</a></li>
+            <li><a href="contact.html">Request a demo</a></li>
+            <li><a href="contact.html">Talk to sales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

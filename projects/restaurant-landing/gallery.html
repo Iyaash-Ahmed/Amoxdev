@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Ember &amp; Oak | AmoxDev Demo</title>
+  <meta name="description" content="Inside Ember & Oak — the dining room, the oak fire, the plates and the people. A photo gallery of a wood-fired kitchen in the Dockside Quarter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Reserve a table</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= PAGE HEAD ================= -->
+  <header class="page-head">
+    <div class="container">
+      <span class="demo-badge">Project demo — built by AmoxDev</span>
+      <span class="eyebrow">Gallery</span>
+      <h1>The room, the fire,<br /><span class="gradient-text">and what comes off it.</span></h1>
+      <p class="lede">Twenty-eight seats, one oak oven and a pass you can see from every table. Here's what a Friday night looks like from the inside.</p>
+      <div class="menu-notes">
+        <span>Click any photo to enlarge</span>
+        <span><strong>←</strong> and <strong>→</strong> to browse</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= FILTER TABS ================= -->
+  <div class="menu-tabs">
+    <div class="container">
+      <div class="tabs" role="tablist" aria-label="Gallery categories">
+        <button class="tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="room">The room</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="fire">The fire</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="plates">The plates</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="guests">Guests</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= GRID ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="gallery-grid" id="galleryGrid">
+
+        <figure class="shot wide tall reveal" data-cat="room" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="The Ember &amp; Oak dining room, copper lamps glowing over timber tables" loading="lazy" />
+          <figcaption><strong>The dining room</strong>Twenty-eight seats, one seating a night</figcaption>
+        </figure>
+
+        <figure class="shot tall reveal" data-cat="fire" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Skewers and vegetables charring over open oak coals" loading="lazy" />
+          <figcaption><strong>Coals at 6am</strong>Lit before anyone else arrives</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="fire" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80" alt="Chef Elio Marsh finishing a plate under the pass lamps" loading="lazy" />
+          <figcaption><strong>On the pass</strong>Chef Elio Marsh</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="plates" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1470119693884-47d3a1d1f180?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1470119693884-47d3a1d1f180?auto=format&fit=crop&w=800&q=80" alt="Corn cobs charring over an open flame until blistered" loading="lazy" />
+          <figcaption><strong>Ember-charred corn</strong>Straight off the coals</figcaption>
+        </figure>
+
+        <figure class="shot wide reveal" data-cat="fire" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1000&q=80" alt="A chef's hands slicing herbs and mushrooms on a board" loading="lazy" />
+          <figcaption><strong>Prep, 4pm</strong>Everything cut the day it's served</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="plates" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=80" alt="Slow-smoked lamb shoulder sliced on a wooden board" loading="lazy" />
+          <figcaption><strong>Smoked lamb shoulder</strong>Eight hours over oak</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="room" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="The bar at Ember &amp; Oak with bottles lined up under warm lights" loading="lazy" />
+          <figcaption><strong>The bar</strong>Where the glasses get smoked</figcaption>
+        </figure>
+
+        <figure class="shot tall reveal" data-cat="guests" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1568644396922-5c3bfae12521?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1568644396922-5c3bfae12521?auto=format&fit=crop&w=800&q=80" alt="Guests raising glasses together at the bar" loading="lazy" />
+          <figcaption><strong>Friday, 8pm</strong>The room at full tilt</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="plates" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=800&q=80" alt="A wood-fired pizza with melted cheese pulling away from the slice" loading="lazy" />
+          <figcaption><strong>Straight from the oven</strong>Ninety seconds, that's all it takes</figcaption>
+        </figure>
+
+        <figure class="shot wide reveal" data-cat="guests" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1000&q=80" alt="Friends reaching across a table to share plates of food" loading="lazy" />
+          <figcaption><strong>Made for sharing</strong>Most of the menu lands in the middle</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="room" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="The dining room set for service, timber tables under low light" loading="lazy" />
+          <figcaption><strong>Before service</strong>Tables set, coals settling</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="plates" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=80" alt="A whiskey old fashioned being poured over ice with an orange peel" loading="lazy" />
+          <figcaption><strong>Oak-smoked old fashioned</strong>Smoked under a glass cloche</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="guests" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=800&q=80" alt="A busy dining room with guests seated at timber tables" loading="lazy" />
+          <figcaption><strong>Every table watched</strong>Small room, no hiding place</figcaption>
+        </figure>
+
+        <figure class="shot wide reveal" data-cat="room" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80" alt="The street outside the restaurant in the Dockside Quarter" loading="lazy" />
+          <figcaption><strong>56 Kestrel Lane</strong>Five minutes from the Dockside tram stop</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="plates" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80" alt="A salmon fillet plated on dark stoneware with greens" loading="lazy" />
+          <figcaption><strong>Cedar-plank salmon</strong>Alder smoke, citrus butter</figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="plates" tabindex="0"
+                data-full="https://images.unsplash.com/photo-1533777324565-a040eb52facd?auto=format&fit=crop&w=1600&q=80">
+          <img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?auto=format&fit=crop&w=800&q=80" alt="A table laid with several shared dishes seen from above" loading="lazy" />
+          <figcaption><strong>Tonight's spread</strong>Twelve farms on one table</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img class="bg" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" />
+        <div class="inner">
+          <h2>Better in person.</h2>
+          <p>The photos leave out the smell of the oak. Book a table and we'll show you the rest.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="contact.html">Book a reservation</a>
+            <a class="btn btn-ghost" href="menu.html">View the full menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+    <img id="lbImg" src="" alt="" />
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo">›</button>
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+          <p>A wood-fired, farm-to-table kitchen in the Dockside Quarter. Twenty-eight seats, twelve farms, one oak oven. Open since 2016.</p>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="menu.html#starters">Starters</a></li>
+            <li><a href="menu.html#mains">Main course</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+            <li><a href="menu.html#drinks">Drinks</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li><a href="contact.html">Reservations</a></li>
+            <li><a href="index.html#menu">Hours &amp; location</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Large parties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">The kitchen</a></li>
+            <li><a href="about.html">Farm partners</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="gallery.js"></script>
+  <script src="reveal.js"></script>
+</body>
+</html>

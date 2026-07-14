@@ -1,0 +1,406 @@
+/* Blackwood & Cole — project-specific layer on top of ../_shared/style.css
+   Brand direction: authoritative, serious, old-world counsel.
+   Ink-navy ground, brass/champagne accents, serif display type. */
+
+:root {
+  /* Override the shared palette for a law-firm identity */
+  --bg: #05070f;
+  --bg-soft: #0a0e1b;
+  --text: #edeade;
+  --muted: #9ba0af;
+  --accent: #b9912f;          /* brass */
+  --accent-2: #e6c877;        /* champagne */
+  --gradient: linear-gradient(135deg, #b9912f, #e6c877);
+  --glow: rgba(185, 145, 47, 0.32);
+  --card: rgba(255, 255, 255, 0.035);
+  --card-hover: rgba(230, 200, 119, 0.07);
+  --border: rgba(230, 200, 119, 0.14);
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+  --nav-bg: rgba(5, 7, 15, 0.78);
+  --radius: 8px;              /* squarer, more formal than the reference */
+
+  --bc-line: rgba(230, 200, 119, 0.16);
+  --bc-glow: rgba(185, 145, 47, 0.22);
+}
+
+/* Serif display type — the single biggest signal of a traditional firm */
+h1, h2, h3, .logo, .stat-strip .stat strong {
+  font-family: "Playfair Display", "Georgia", serif;
+  letter-spacing: 0;
+}
+.logo { font-weight: 600; }
+
+/* ---------- Nav ---------- */
+.demo-nav { border-bottom: 1px solid var(--bc-line); }
+.demo-nav .nav-cta {
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: var(--gradient);
+  color: #14100a;
+  font-weight: 600;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  font-family: "Inter", sans-serif;
+}
+.demo-nav .nav-right { display: flex; align-items: center; gap: 20px; }
+.demo-nav .nav-links a { letter-spacing: 0.02em; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  padding: 84px 0 64px;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -35%; right: -12%;
+  width: 640px; height: 640px;
+  background: radial-gradient(circle, var(--bc-glow), transparent 65%);
+  filter: blur(24px);
+  pointer-events: none;
+}
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+.hero-copy .eyebrow {
+  color: var(--accent-2);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.74rem;
+  display: block;
+  margin-bottom: 16px;
+}
+.hero-copy h1 {
+  font-size: clamp(2.3rem, 4.4vw, 3.5rem);
+  line-height: 1.14;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.hero-copy .lede {
+  color: var(--muted);
+  font-size: 1.08rem;
+  max-width: 31em;
+  margin-bottom: 30px;
+}
+.hero .btn-row { justify-content: flex-start; }
+.hero-figure {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--bc-line);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+.hero-figure img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.75) contrast(1.05);
+}
+.hero-figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(5, 7, 15, 0.88));
+}
+.hero-figure .figure-tag {
+  position: absolute;
+  left: 24px; bottom: 22px;
+  z-index: 2;
+  font-size: 0.88rem;
+  color: #d8d4c6;
+}
+.hero-figure .figure-tag strong {
+  display: block;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.3rem;
+  color: var(--text);
+}
+
+/* Floating credential card */
+.hero-badge {
+  position: absolute;
+  left: -26px; bottom: 44px;
+  z-index: 3;
+  background: rgba(10, 14, 27, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--bc-line);
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+.hero-badge .dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #6fbf8b;
+  box-shadow: 0 0 0 4px rgba(111, 191, 139, 0.16);
+}
+.hero-badge span { font-size: 0.85rem; color: var(--muted); }
+.hero-badge strong { display: block; color: var(--text); font-size: 0.95rem; font-family: "Inter", sans-serif; }
+
+/* ---------- Trust bar (bar associations & rankings) ---------- */
+.trustbar {
+  border-top: 1px solid var(--bc-line);
+  border-bottom: 1px solid var(--bc-line);
+  padding: 26px 0;
+  background: var(--bg-soft);
+}
+.trustbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.trustbar p {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.trustbar .logos { display: flex; gap: 38px; flex-wrap: wrap; }
+.trustbar .logos span {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--muted);
+  opacity: 0.75;
+  transition: opacity 0.25s, color 0.25s;
+}
+.trustbar .logos span:hover { opacity: 1; color: var(--accent-2); }
+
+/* ---------- Practice-area cards ---------- */
+.practice-card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+.practice-card .thumb { height: 172px; overflow: hidden; position: relative; }
+.practice-card .thumb::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(5, 7, 15, 0.1), rgba(5, 7, 15, 0.55));
+}
+.practice-card .thumb img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: saturate(0.7);
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s;
+}
+.practice-card:hover .thumb img { transform: scale(1.06); filter: saturate(0.95); }
+.practice-card .body { padding: 24px 26px 28px; }
+.practice-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.practice-card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
+.practice-card .more {
+  color: var(--accent-2);
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.practice-card .more::after { content: " →"; transition: margin 0.2s; }
+.practice-card:hover .more::after { margin-left: 5px; }
+
+/* ---------- Split feature ---------- */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.split.reverse .split-media { order: 2; }
+.split-media {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--bc-line);
+  box-shadow: var(--shadow);
+}
+.split-media img { width: 100%; height: 420px; object-fit: cover; filter: saturate(0.8); }
+.split-copy h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 18px; line-height: 1.24; font-weight: 600; }
+.split-copy p { color: var(--muted); margin-bottom: 18px; }
+.result-list { list-style: none; display: grid; gap: 12px; margin-bottom: 26px; }
+.result-list li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  color: var(--text);
+  font-size: 0.96rem;
+}
+.result-list li::before {
+  content: "✓";
+  color: var(--accent-2);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.result-list li strong { color: var(--text); }
+
+/* ---------- Testimonials ---------- */
+.quote-card { display: flex; flex-direction: column; gap: 20px; }
+.quote-card blockquote {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.62;
+  color: var(--text);
+  font-style: italic;
+}
+.quote-card .who { display: flex; align-items: center; gap: 14px; }
+.quote-card .who img {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--bc-line);
+}
+.quote-card .who strong { display: block; font-size: 0.95rem; }
+.quote-card .who span { color: var(--muted); font-size: 0.85rem; }
+.stars { color: var(--accent-2); letter-spacing: 3px; font-size: 0.9rem; }
+
+/* ---------- CTA band ---------- */
+.cta-band {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--bc-line);
+  padding: 72px 40px;
+  text-align: center;
+}
+.cta-band img.bg {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+}
+.cta-band::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(120deg, rgba(5, 7, 15, 0.86), rgba(185, 145, 47, 0.3));
+}
+.cta-band .inner { position: relative; z-index: 2; }
+.cta-band h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin-bottom: 14px; font-weight: 600; }
+.cta-band p { color: #d9d5c8; margin-bottom: 28px; max-width: 46em; margin-left: auto; margin-right: auto; }
+
+/* ---------- Attorneys ---------- */
+.team-card { padding: 0; overflow: hidden; text-align: left; }
+.team-card img { width: 100%; height: 300px; object-fit: cover; filter: saturate(0.78); transition: filter 0.5s; }
+.team-card:hover img { filter: saturate(1); }
+.team-card .body { padding: 24px 26px 28px; }
+.team-card h3 { font-size: 1.2rem; margin-bottom: 4px; }
+.team-card .role {
+  color: var(--accent-2);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.team-card p { color: var(--muted); font-size: 0.92rem; }
+
+/* ---------- Contact layout ---------- */
+.contact-split {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: start;
+}
+.contact-detail { display: grid; gap: 22px; }
+.contact-detail .row { display: flex; gap: 14px; align-items: flex-start; }
+.contact-detail .row .ico { font-size: 1.25rem; }
+.contact-detail .row strong { display: block; font-size: 0.95rem; margin-bottom: 2px; }
+.contact-detail .row span { color: var(--muted); font-size: 0.92rem; }
+.contact-map {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--bc-line);
+  margin-top: 8px;
+}
+.contact-map img { width: 100%; height: 210px; object-fit: cover; filter: saturate(0.8); }
+.demo-form { margin: 0; max-width: none; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+/* Privilege / confidentiality notice */
+.privilege-note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 1px solid var(--bc-line);
+  border-left: 3px solid var(--accent);
+  background: rgba(185, 145, 47, 0.05);
+  border-radius: 6px;
+  padding: 14px 16px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--bc-line);
+  background: var(--bg-soft);
+  padding: 56px 0 0;
+  margin-top: 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 44px;
+}
+.footer-grid h4 {
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 16px;
+}
+.footer-grid ul { list-style: none; display: grid; gap: 10px; }
+.footer-grid a { color: var(--text); font-size: 0.93rem; opacity: 0.8; }
+.footer-grid a:hover { opacity: 1; color: var(--accent-2); }
+.footer-brand .logo { font-size: 1.35rem; display: block; margin-bottom: 12px; }
+.footer-brand p { color: var(--muted); font-size: 0.93rem; max-width: 28em; }
+.footer-bottom {
+  border-top: 1px solid var(--bc-line);
+  padding: 22px 0 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+.footer-bottom .back-link { color: var(--accent-2); font-weight: 600; }
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .practice-card .thumb img, .team-card img { transition: none; }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 940px) {
+  .hero-grid, .split, .contact-split { grid-template-columns: 1fr; gap: 36px; }
+  .split.reverse .split-media { order: 0; }
+  .hero-figure img { height: 330px; }
+  .split-media img { height: 300px; }
+  .hero-badge { left: 14px; bottom: 14px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
+  .demo-nav .nav-links { display: none; }
+}
+@media (max-width: 560px) {
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .trustbar .logos { gap: 22px; }
+  .demo-nav .nav-right .back-link { display: none; }
+}

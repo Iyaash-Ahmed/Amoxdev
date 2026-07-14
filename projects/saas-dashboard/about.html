@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Pulsegrid | AmoxDev Demo</title>
+  <meta name="description" content="Pulsegrid began in 2019 as an internal tool built by three engineers who were tired of dashboards that took 40 seconds to load. Meet Mara Odell, Theo Banks and Sana Iyer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Pulse<span class="gradient-text">grid</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Request a demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Our story</span>
+        <h1>We got tired of dashboards<br /><span class="gradient-text">nobody opened.</span></h1>
+        <p class="lede">Pulsegrid started in 2019 as an internal tool three engineers built because the analytics stack at their last job took 40 seconds to load a single chart. It shouldn't take that long to know what's happening inside your own product.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Request a demo</a>
+          <a class="btn btn-ghost" href="index.html">See the product</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80" alt="The Pulsegrid engineering team working in their open-plan office" />
+        <figcaption class="figure-tag">
+          <strong>Founded 2019</strong>
+          Remote-first · 42 people across 9 countries
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <!-- ================= STATS ================= -->
+  <div class="container">
+    <div class="stat-strip reveal">
+      <div class="stat"><strong>2019</strong><span>Founded</span></div>
+      <div class="stat"><strong>42</strong><span>People</span></div>
+      <div class="stat"><strong>6,200+</strong><span>Teams onboarded</span></div>
+      <div class="stat"><strong>99.98%</strong><span>Platform uptime</span></div>
+    </div>
+  </div>
+
+  <!-- ================= LEADERSHIP ================= -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Leadership</p>
+      <h2 class="section-title reveal">The people building <span class="gradient-text">Pulsegrid</span></h2>
+
+      <div class="grid grid-3">
+        <article class="card team-card reveal">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80" alt="Portrait of Mara Odell, co-founder and CEO of Pulsegrid" loading="lazy" />
+          <div class="body">
+            <h3>Mara Odell</h3>
+            <p class="role">Co-founder &amp; CEO</p>
+            <p>Spent six years running the data platform team at a payments startup before going all-in on Pulsegrid. Still reviews the weekly uptime report line by line.</p>
+          </div>
+        </article>
+
+        <article class="card team-card reveal">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=80" alt="Portrait of Theo Banks, co-founder and CTO of Pulsegrid" loading="lazy" />
+          <div class="body">
+            <h3>Theo Banks</h3>
+            <p class="role">Co-founder &amp; CTO</p>
+            <p>Designed the streaming pipeline that now processes 48 billion events a day without falling over. Owns the pager, on purpose.</p>
+          </div>
+        </article>
+
+        <article class="card team-card reveal">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Portrait of Sana Iyer, Head of Product at Pulsegrid" loading="lazy" />
+          <div class="body">
+            <h3>Sana Iyer</h3>
+            <p class="role">Head of Product</p>
+            <p>Obsessed with building dashboards people check on their own, without a reminder from their manager. Ships the changelog every fortnight.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRINCIPLES ================= -->
+  <section class="section" style="background:var(--bg-soft)">
+    <div class="container">
+      <p class="section-eyebrow reveal">Our mission</p>
+      <div class="split reverse reveal">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Close-up of the hardware behind Pulsegrid's event-streaming infrastructure" loading="lazy" />
+        </div>
+        <div class="split-copy">
+          <h2>Metrics should fit in a glance,<br />not a meeting</h2>
+          <p>Three principles have survived every rewrite of the product since 2019 — and every argument about the roadmap since.</p>
+          <ul class="result-list">
+            <li><strong>Speed is a feature.</strong> If a dashboard takes longer than a coffee break to load, we treat it as broken. Median load is 240ms, and we watch it.</li>
+            <li><strong>Self-serve by default.</strong> Anyone on a team should build the view they need without filing a ticket with data engineering.</li>
+            <li><strong>Own your data.</strong> Export anything, anytime, in an open format. Your event history is yours — not locked behind our UI.</li>
+          </ul>
+          <a class="btn btn-primary" href="contact.html">Talk to the team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW WE BUILD ================= -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">How we work</p>
+      <h2 class="section-title reveal">Small team, <span class="gradient-text">short feedback loops</span></h2>
+
+      <div class="grid grid-3">
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Pulsegrid engineers pairing on a feature at a shared desk" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">🛠️</span>
+          <div class="body">
+            <h3>We ship every fortnight</h3>
+            <p>Every release lands in the public changelog with version numbers, dates and the bugs we broke on the way.</p>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="An abstract visualisation of a global data network" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">🌍</span>
+          <div class="body">
+            <h3>Remote-first since day one</h3>
+            <p>Forty-two people across nine countries, one on-call rotation, and a status page we don't hide from anyone.</p>
+          </div>
+        </article>
+
+        <article class="card feature-card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="A Pulsegrid support engineer on a customer call" loading="lazy" /></div>
+          <span class="ico" aria-hidden="true">💬</span>
+          <div class="body">
+            <h3>Engineers answer support</h3>
+            <p>The person who replies to your ticket can also fix it. It keeps us honest about what's actually broken.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img class="bg" src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" />
+        <div class="inner">
+          <h2>Let's put your metrics on one screen.</h2>
+          <p>Bring your data sources. We'll build the workspace live on the call and hand you the keys.</p>
+          <a class="btn btn-primary" href="contact.html">Book a live demo</a>
+          <p class="fine">14-day trial · no credit card · SOC 2 Type II</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Pulse<span class="gradient-text">grid</span></span>
+          <p>Real-time product analytics for teams who'd rather look at their metrics than wait for them. Founded in 2019.</p>
+          <span class="footer-status"><span class="dot"></span>All systems operational — 99.98% uptime</span>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html">Real-time analytics</a></li>
+            <li><a href="index.html">Custom dashboards</a></li>
+            <li><a href="index.html">Smart alerts</a></li>
+            <li><a href="index.html">Exports &amp; connectors</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="index.html">API reference</a></li>
+            <li><a href="index.html">Docs hub</a></li>
+            <li><a href="index.html">Changelog</a></li>
+            <li><a href="contact.html">Status page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">Our team</a></li>
+            <li><a href="contact.html">Request a demo</a></li>
+            <li><a href="contact.html">Talk to sales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember &amp; Oak — Wood-Fired, Farm-to-Table | AmoxDev Demo</title>
+  <meta name="description" content="Ember & Oak is a wood-fired, farm-to-table kitchen in the Dockside Quarter. Everything on the menu is grilled, smoked or roasted over oak coals. Reserve a table." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Reserve a table</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="demo-badge">Project demo — built by AmoxDev</span>
+        <span class="eyebrow">Wood-Fired &amp; Farm-to-Table</span>
+        <h1>Everything on the menu<br /><span class="gradient-text">touches the fire.</span></h1>
+        <p class="lede">Ember &amp; Oak is a wood-fired kitchen in the Dockside Quarter, sourcing from twelve local farms and grilling, smoking or roasting nearly every dish over oak coals. No gas range. No shortcuts.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Reserve a table</a>
+          <a class="btn btn-ghost" href="menu.html">View the full menu</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=80" alt="The Ember &amp; Oak dining room, copper lamps glowing over timber tables" />
+        <figcaption class="figure-tag">
+          <strong>Twenty-eight seats</strong>
+          Dockside Quarter, since 2016
+        </figcaption>
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <div>
+            <strong>Tables open tonight</strong>
+            <span>Kitchen closes at 10:00pm</span>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </header>
+
+  <!-- ================= FARM PARTNERS ================= -->
+  <section class="trustbar">
+    <div class="container">
+      <p>We buy from</p>
+      <div class="logos">
+        <span>Halloway Farm</span>
+        <span>Kestrel Creek Dairy</span>
+        <span>Bramble &amp; Rye</span>
+        <span>Dockside Fish Co.</span>
+        <span>Ottersby Orchard</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stat-strip reveal">
+      <div class="stat"><strong>4.9★</strong><span>350+ reviews</span></div>
+      <div class="stat"><strong>2016</strong><span>Open since</span></div>
+      <div class="stat"><strong>100%</strong><span>Oak-fired kitchen</span></div>
+      <div class="stat"><strong>12</strong><span>Local farm partners</span></div>
+    </div>
+  </div>
+
+  <!-- ================= MENU ================= -->
+  <section class="section" id="menu">
+    <div class="container">
+      <p class="section-eyebrow reveal">From the kitchen</p>
+      <div class="cat-head reveal">
+        <h2 class="section-title">Menu <span class="gradient-text">highlights</span></h2>
+        <span class="cat-note">Six of twenty-four — <a href="menu.html" style="color:var(--accent-2);font-weight:600;">see the full menu →</a></span>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Signature</span>
+            <img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?auto=format&fit=crop&w=800&q=80" alt="Hand-rolled tagliatelle with whipped burrata, served with red wine" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Charred Fig &amp; Burrata Pasta</h3>
+              <span class="price">$22</span>
+            </div>
+            <p>Hand-rolled tagliatelle, blistered figs, whipped burrata, brown butter.</p>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">8-hour smoke</span>
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=80" alt="Slow-smoked lamb shoulder, sliced and resting on a wooden board" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Smoked Lamb Shoulder</h3>
+              <span class="price">$28</span>
+            </div>
+            <p>Slow-cooked eight hours over oak, salsa verde, charred flatbread.</p>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="Cedar-plank salmon fillet plated with fennel slaw and citrus butter" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Cedar-Plank Salmon</h3>
+              <span class="price">$26</span>
+            </div>
+            <p>Alder-smoked salmon, fennel slaw, citrus beurre blanc.</p>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Wood-fired margherita pizza with blistered crust on a timber board" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Wood-Fired Margherita</h3>
+              <span class="price">$18</span>
+            </div>
+            <p>San Marzano tomato, fior di latte, basil, first-press olive oil.</p>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <span class="flag">Vegetarian</span>
+            <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=800&q=80" alt="Roasted beet and walnut salad with whipped goat cheese in a shallow bowl" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Roasted Beet &amp; Walnut Salad</h3>
+              <span class="price">$14</span>
+            </div>
+            <p>Whipped goat cheese, candied walnut, sherry vinaigrette.</p>
+          </div>
+        </article>
+
+        <article class="card dish-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80" alt="Burnt honey panna cotta with warm honey poured over the top" loading="lazy" />
+          </div>
+          <div class="body">
+            <div class="dish-head">
+              <h3>Burnt Honey Panna Cotta</h3>
+              <span class="price">$11</span>
+            </div>
+            <p>Torched honeycomb, sea salt, toasted almond.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="btn-row reveal" style="margin-top:38px;">
+        <a class="btn btn-primary" href="menu.html">See the full menu — 24 dishes</a>
+        <a class="btn btn-ghost" href="gallery.html">Browse the gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHEF ================= -->
+  <section class="section" style="background:var(--bg-soft)">
+    <div class="container">
+      <p class="section-eyebrow reveal">The kitchen</p>
+      <div class="split reveal">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=80" alt="Chef Elio Marsh finishing a plate under the pass lamps" loading="lazy" />
+        </div>
+        <div class="split-copy">
+          <h2>Chef Elio Marsh<br />and one stubborn oven</h2>
+          <p>Elio trained in wood-fired kitchens across Umbria before converting a dockside warehouse unit into a single-oven kitchen in 2016. When the oak deliveries ran late that first winter, he closed for two nights rather than install a gas range.</p>
+          <ul class="result-list">
+            <li>Fire, not electricity — no induction, no convection ovens</li>
+            <li>The menu follows the farm, not a fixed print run</li>
+            <li>Twenty-eight seats, so every table gets watched</li>
+            <li>Coals lit at 6am, every day the kitchen opens</li>
+          </ul>
+          <p class="signature">— Elio Marsh, Founder &amp; Head Chef</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FIRE / SOURCING ================= -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Over the coals</p>
+      <div class="split reverse reveal">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="Skewers and vegetables charring over open oak coals" loading="lazy" />
+        </div>
+        <div class="split-copy">
+          <h2>Twelve farms,<br />one delivery van</h2>
+          <p>Everything that hits the fire came off a truck we can name. Our growers are within ninety minutes of the dining room, which is why the specials board changes on a Tuesday and nobody argues about it.</p>
+          <p>What arrives in the morning is what you'll eat that night. If the fish was landed short, the fish is off — we'd rather tell you than freeze it.</p>
+          <a class="btn btn-primary" href="about.html">Read our story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOURS & LOCATION ================= -->
+  <section class="section" style="background:var(--bg-soft)">
+    <div class="container">
+      <p class="section-eyebrow reveal">Visit us</p>
+      <h2 class="section-title reveal">Hours &amp; <span class="gradient-text">location</span></h2>
+
+      <div class="visit-grid">
+        <div class="card reveal">
+          <h3 style="margin-bottom:16px;">Opening hours</h3>
+          <ul class="hours-list">
+            <li><span>Tuesday – Thursday</span><span>5:00pm – 10:00pm</span></li>
+            <li><span>Friday – Saturday</span><span>5:00pm – 11:00pm</span></li>
+            <li><span>Sunday</span><span>4:00pm – 9:00pm</span></li>
+            <li class="closed"><span>Monday</span><span>Closed</span></li>
+          </ul>
+        </div>
+
+        <div class="card reveal">
+          <h3 style="margin-bottom:16px;">Find us</h3>
+          <p class="addr">
+            <strong>56 Kestrel Lane</strong>
+            Dockside Quarter
+          </p>
+          <p class="addr" style="margin-top:14px;">
+            Street parking is free after 6pm, or it's a five-minute walk from the Dockside Tram Stop.
+          </p>
+          <p class="addr" style="margin-top:14px;">
+            <strong>(555) 019-2847</strong>
+            Parties over 10, please call us.
+          </p>
+        </div>
+
+        <div class="visit-photo reveal">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="The street outside the restaurant in the Dockside Quarter at dusk" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow reveal">Guests</p>
+      <h2 class="section-title reveal">What people say <span class="gradient-text">on the way out</span></h2>
+
+      <div class="grid grid-2">
+        <div class="card quote-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The lamb shoulder has ruined every other lamb shoulder for me. You can taste the eight hours. Book ahead — twenty-eight seats go fast on a Friday."</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="" loading="lazy" />
+            <div>
+              <strong>Marcus Bell</strong>
+              <span>Regular since 2018</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card quote-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"They told us the fish hadn't come in and offered something better instead. That kind of honesty is rarer than the cooking, and the cooking is extraordinary."</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="" loading="lazy" />
+            <div>
+              <strong>Isla Fenwick</strong>
+              <span>Dockside Food Review</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img class="bg" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" />
+        <div class="inner">
+          <h2>Tables go fast on weekends.</h2>
+          <p>Twenty-eight seats, one seating a night, and a menu that changes with the harvest. Reserve yours before the coals are lit.</p>
+          <a class="btn btn-primary" href="contact.html">Book a reservation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Ember <span class="gradient-text">&amp; Oak</span></span>
+          <p>A wood-fired, farm-to-table kitchen in the Dockside Quarter. Twenty-eight seats, twelve farms, one oak oven. Open since 2016.</p>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="menu.html#starters">Starters</a></li>
+            <li><a href="menu.html#mains">Main course</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+            <li><a href="menu.html#drinks">Drinks</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li><a href="contact.html">Reservations</a></li>
+            <li><a href="index.html#menu">Hours &amp; location</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Large parties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">The kitchen</a></li>
+            <li><a href="about.html">Farm partners</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>

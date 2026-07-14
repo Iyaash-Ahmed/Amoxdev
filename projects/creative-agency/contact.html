@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Glasswing Studio | AmoxDev Demo</title>
+  <meta name="description" content="Send Glasswing Studio your brief. We reply within two business days with next steps — and whether we're the right studio for the project." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="demo-nav">
+    <div class="container">
+      <span class="logo">Glasswing <span class="gradient-text">Studio</span></span>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="../../index.html#projects" class="back-link">← Back to AmoxDev</a>
+        <a href="contact.html" class="nav-cta">Start a project</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="demo-hero" style="padding-bottom:32px;">
+    <div class="container">
+      <span class="eyebrow">Start a project</span>
+      <h1>Got a brand worth <span class="gradient-text">fighting for?</span></h1>
+      <p>Tell us about the project and we'll reply within two business days with next steps — and whether we're the right studio for it.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container contact-split">
+
+      <!-- Left: studio details -->
+      <aside class="contact-detail reveal">
+        <div class="row">
+          <span class="ico">📍</span>
+          <div>
+            <strong>The studio</strong>
+            <span>118 Sackville Lane (the old print shop)<br />Portland, OR 97209</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">✉️</span>
+          <div>
+            <strong>New business</strong>
+            <span>studio@glasswing.example</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <span>+1 (503) 555-0172</span>
+          </div>
+        </div>
+        <div class="row">
+          <span class="ico">🕒</span>
+          <div>
+            <strong>Hours</strong>
+            <span>Mon–Fri, 9:00am – 6:00pm PT<br />We reply to every brief within two business days.</span>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=80" alt="The street outside the Glasswing studio in Portland's warehouse district" loading="lazy" />
+        </div>
+      </aside>
+
+      <!-- Right: brief form -->
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Send us the brief</h3>
+        <p style="color:var(--muted);font-size:0.93rem;margin-bottom:24px;">The messy one-paragraph version is fine. We'd rather read the real problem than a polished RFP.</p>
+
+        <form class="demo-form" onsubmit="event.preventDefault(); this.reset(); alert('Demo form — no data is sent.');">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Robin Hale" required />
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" placeholder="robin@brand.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" placeholder="Company or brand name" />
+            </div>
+            <div class="field">
+              <label for="service">What do you need?</label>
+              <select id="service">
+                <option>Brand Identity</option>
+                <option>Campaign Film</option>
+                <option>Interactive Web</option>
+                <option>Motion Design</option>
+                <option>Art Direction</option>
+                <option>Social Content</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">What are you looking to create?</label>
+            <textarea id="message" rows="6" placeholder="Tell us about the brief…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send project brief</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Glasswing <span class="gradient-text">Studio</span></span>
+          <p>An independent creative agency for brand identity, campaign film and interactive web. Founded 2016 in a converted print shop.</p>
+        </div>
+        <div>
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="index.html">Brand Identity</a></li>
+            <li><a href="index.html">Campaign Films</a></li>
+            <li><a href="index.html">Interactive Web</a></li>
+            <li><a href="index.html">Motion Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html">The team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Work</h4>
+          <ul>
+            <li><a href="index.html">Aperture Coffee Co.</a></li>
+            <li><a href="index.html">Kindred Outdoors</a></li>
+            <li><a href="index.html">Nolan Bikes</a></li>
+            <li><a href="index.html">Solstice Festival</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fictional demo site built to showcase AmoxDev's web development work.</span>
+        <a class="back-link" href="../../index.html#projects">← Back to AmoxDev portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reveal.js"></script>
+</body>
+</html>
