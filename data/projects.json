@@ -126,5 +126,21 @@
       "Product Demo"
     ],
     "date": "2025-05-18"
+  },
+  {
+    "id": 9,
+    "title": "Robotics Technology Website",
+    "category": "Education",
+    "image": "https://iyaash-ahmed.github.io/robotics-website/images/image1.jpg",
+    "description": "A multi-page, responsive informational site about robotics — its advantages, real-world uses, types of robots and history. Built with vanilla HTML, CSS and JavaScript, featuring a shared navigation component, an image carousel and animated stat counters.",
+    "liveUrl": "https://iyaash-ahmed.github.io/robotics-website/",
+    "githubUrl": "https://github.com/Iyaash-Ahmed/robotics-website",
+    "featured": true,
+    "tags": [
+      "Robotics",
+      "Responsive",
+      "Multi-page"
+    ],
+    "date": "2026-09-15"
   }
 ]
