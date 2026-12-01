@@ -1,43 +1,41 @@
-# AmoxDev — Portfolio Website
+# AmoxDev Portfolio
 
-A premium, animated developer portfolio for **AmoxDev** — business website developer.
-Built with pure HTML, CSS and JavaScript (no build step, no dependencies), so it runs
-anywhere and deploys to any static host for free.
+Personal developer portfolio of Iyaash Ahmed (AmoxDev). Built with plain HTML, CSS and
+JavaScript, with no build step and no dependencies, so it runs on any static host.
 
-## ✨ Features
+**Live site:** https://iyaash-ahmed.github.io/Amoxdev/
 
-- 🌙 **Dark / Light mode** — toggle in the navbar, saved in `localStorage`
-- 🗂 **JSON-based project CMS** — no hardcoded projects, edit one file
-- 🔍 **Real-time search** — searches titles, tags and categories
-- 🏷 **Category filters** — chips generated automatically from your data
-- ↕️ **Sorting** — Newest, Oldest, A→Z (featured projects always first)
-- 🖼 **Live preview modal** — big image, description, Live & GitHub buttons
-- 📄 **Pagination** — 6 projects per page, handles any collection size
-- ⚡ **Lazy-loaded images** with fade-in
-- 🎨 **Animations** — animated gradient background, custom cursor, mouse spotlight,
-  magnetic buttons, 3D card tilt, scroll reveals, staggered loading, floating hero,
-  animated counters, smooth page transitions
-- 📱 **Fully responsive** — 3–4 columns desktop, 2 tablet, 1 mobile
-- ♿ Respects `prefers-reduced-motion`
+## Features
 
-## 🚀 Running the site
+- **Dark and light themes:** toggle in the navbar, saved in `localStorage`
+- **JSON project data:** projects are loaded from one file instead of being hardcoded
+- **Real-time search** across titles, tags and categories
+- **Category filters** generated automatically from the project data
+- **Sorting:** newest, oldest, A to Z (featured projects always first)
+- **Project preview modal** with image, description, and live/GitHub links
+- **Pagination:** 6 projects per page
+- **Lazy-loaded images** with fade-in
+- **Animations:** gradient background, custom cursor, magnetic buttons, card tilt,
+  scroll reveals, animated counters and page transitions
+- **Responsive layout:** 3–4 columns on desktop, 2 on tablet, 1 on mobile
+- Respects `prefers-reduced-motion`
 
-The projects are loaded from `data/projects.json` with `fetch()`, which browsers only
-allow over HTTP. So run a tiny local server (any option works):
+## Running the site
 
-**Option A — VS Code (easiest):** install the **Live Server** extension → right-click
-`index.html` → *Open with Live Server*.
+Projects are loaded from `data/projects.json` with `fetch()`, which browsers only allow
+over HTTP, so run a local server:
 
-**Option B — Python:** `python -m http.server 8000` then open <http://localhost:8000>
+- **VS Code:** install the Live Server extension, then right-click `index.html` and choose
+  *Open with Live Server*
+- **Python:** `python -m http.server 8000`, then open <http://localhost:8000>
+- **Node:** `npx serve .`
 
-**Option C — Node:** `npx serve .`
+If you open `index.html` directly, the site still works but shows the fallback demo
+projects from `data/projects.js`.
 
-> If you double-click `index.html` instead, the site still works but shows built-in
-> demo projects (from `data/projects.js`) and a small notice.
+## Adding projects
 
-## ✏️ Adding your own projects
-
-Edit **`data/projects.json`**. Each project looks like this:
+Edit `data/projects.json`. Each project looks like this:
 
 ```json
 {
@@ -54,41 +52,39 @@ Edit **`data/projects.json`**. Each project looks like this:
 }
 ```
 
-- Put the screenshot in `assets/images/` (JPG/PNG/WebP, ~800×500 looks best)
-- `category` chips are generated automatically — new categories just appear
-- Set `"featured": true` to pin a project to the front with a ★ badge
-- Use `"#"` or `""` for `liveUrl`/`githubUrl` to hide that button in the modal
-- **Tip:** after editing `projects.json`, also update `data/projects.js` (same data,
-  used only as offline fallback) — or just ignore it if you always use a server
+- Put screenshots in `assets/images/` (JPG, PNG or WebP; about 800×500 works best)
+- New categories appear in the filters automatically
+- Set `"featured": true` to show a project first with a featured badge
+- Use `"#"` or `""` for `liveUrl` or `githubUrl` to hide that button
+- After editing `projects.json`, update `data/projects.js` as well (it is the offline fallback)
 
-## 🎨 Customising
+## Customising
 
-- **Colors:** edit the CSS variables at the top of `styles/style.css`
-  (`--accent`, `--accent-2`, backgrounds, etc.)
-- **Your name/text:** edit `index.html` (hero, about, services, contact)
-- **Email:** search for `iyaashahmed7@gmail.com` in `index.html` and `js/app.js`
-- **Socials:** update the links in the Contact section of `index.html`
+- **Colours:** CSS variables at the top of `styles/style.css`
+- **Text and sections:** `index.html` (hero, about, services, contact)
+- **Contact email:** `index.html` and `js/app.js`
+- **Social links:** Contact section of `index.html`
 
-## 🌍 Deploying (free options)
+## Deployment
 
-- **GitHub Pages:** push this folder to a repo → Settings → Pages → deploy from branch
-- **Netlify:** drag & drop this folder at <https://app.netlify.com/drop>
-- **Vercel:** `npx vercel` in this folder
+- **GitHub Pages:** Settings → Pages → Deploy from a branch
+- **Netlify:** drag and drop the folder at <https://app.netlify.com/drop>
+- **Vercel:** run `npx vercel` in the folder
 
-## 📁 Structure
+## Project structure
 
 ```
 Amoxdev/
-├── index.html            # the whole site (all sections)
+├── index.html            # all page sections
 ├── styles/style.css      # design system, themes, animations
-├── js/app.js             # cursor, magnetic buttons, reveals, theme, form
-├── js/projects.js        # CMS: search, filter, sort, pagination, modal
-├── data/projects.json    # ← YOUR PROJECTS LIVE HERE
-├── data/projects.js      # offline fallback copy of the same data
-└── assets/images/        # project screenshots (SVG templates included)
+├── js/app.js             # cursor, buttons, reveals, theme, contact form
+├── js/projects.js        # search, filters, sorting, pagination, modal
+├── data/projects.json    # project data
+├── data/projects.js      # offline fallback copy of the project data
+└── assets/images/        # project screenshots
 ```
 
-## 🔮 Future upgrades (planned)
+## Roadmap
 
-Supabase/Firebase CMS · admin dashboard · blog · case studies · analytics ·
-multi-language · PWA support
+Headless CMS (Supabase or Firebase), admin dashboard, blog, case studies, analytics,
+multi-language support and PWA support.
