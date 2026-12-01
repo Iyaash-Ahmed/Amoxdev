@@ -443,7 +443,7 @@
     const subject = encodeURIComponent(`Project inquiry from ${name}`);
     const body = encodeURIComponent(`Hi AmoxDev,\n\n${message}\n\n— ${name}\n${email}`);
     window.location.href = `mailto:iyaashahmed7@gmail.com?subject=${subject}&body=${body}`;
-    window.showToast("Opening your email app… 📨");
+    window.showToast("Opening your email app…");
   });
 
   /* ---------- Footer year ---------- */
